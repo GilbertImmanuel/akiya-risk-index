@@ -95,7 +95,7 @@ Source: MLIT Real Estate Information Library; MLIT National Land Numerical Infor
 ### Caveats
 
 - Participation is not vacancy. Listings are marketed supply with owner consent, not a vacancy census.
-- The municipal participation list is not included. AtHome returned **503 emergency maintenance** and LIFULL returned **403 CloudFront** on 2026-11-27. The Wayback snapshots are stale and were not used as current. Do not scrape or bypass.
+- The municipal participation list is not included. AtHome returned **503 emergency maintenance** and LIFULL returned **403 CloudFront** on 2026-11-27; retried 2026-12-01, still blocked. The Wayback snapshots are stale and were not used as current. Do not scrape or bypass.
 - The trend chart's month labels are part of the image; the script hard-codes the 53 labels. Update them when MLIT advances the PDF.
 
 ### Regeneration

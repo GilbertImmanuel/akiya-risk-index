@@ -377,4 +377,4 @@ Map by code per year, not by position.
 - **Access date:** 2026-11-27.
 - **Manifest:** `data/raw/akiya_bank_manifest.json`.
 - **Licence:** MLIT public document; attribution required.
-- **Municipal lists:** AtHome `https://www.akiya-athome.jp/government/` returned 503 emergency maintenance; LIFULL `https://www.homes.co.jp/akiyabank/towns/` returned 403 CloudFront on 2026-11-27. The official municipal lists were not scraped. Retry or save manually; do not bypass.
+- **Municipal lists:** AtHome `https://www.akiya-athome.jp/government/` returned 503 emergency maintenance; LIFULL `https://www.homes.co.jp/akiyabank/towns/` returned 403 CloudFront on 2026-11-27. Retried 2026-12-01; still 503/403. The official municipal lists were not scraped. Retry or save manually; do not bypass.

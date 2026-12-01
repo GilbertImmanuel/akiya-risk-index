@@ -1,7 +1,16 @@
 # Research Log
 
-**Last updated:** 2026-11-27
+**Last updated:** 2026-12-01
 **Purpose:** A chronological record of searches, sources, and what they changed. This is the audit trail for the dossier.
+
+---
+
+## 2026-12-01 — Akiya-bank operator pages retried; still blocked
+
+- **Action:** Retried AtHome `https://www.akiya-athome.jp/government/` and LIFULL `https://www.homes.co.jp/akiyabank/towns/` with both httpx and Playwright.
+- **Result:** AtHome still returns **503 emergency maintenance**. LIFULL still returns **403 CloudFront** on the root, prefecture, and paginated pages.
+- **Archive:** No newer Wayback capture. The latest are AtHome 2026-08-11 (908 participants) and LIFULL 2026-01-28 (772). They are not current and were not used.
+- **Decision:** Do not scrape or bypass. Keep the aggregate and prefecture tables. Next: manual save from a user browser, or proceed to Stage E with a documented gap.
 
 ---
 

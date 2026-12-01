@@ -96,7 +96,7 @@
 
 Independent of the MLIT data; can run alongside Stage C.
 
-- [ ] Compile the official municipal participation list. **Blocked:** AtHome returned 503 emergency maintenance and LIFULL returned 403 CloudFront on 2026-11-27. Retry or save the official pages manually; do not bypass.
+- [ ] Compile the official municipal participation list. **Blocked:** AtHome returned 503 emergency maintenance and LIFULL returned 403 CloudFront on 2026-11-27. Retried 2026-12-01; still 503/403. Retry or save the official pages manually; do not bypass.
 - [x] Extract the aggregate listing trend.
 - [ ] Build the participation table: participation dummy, listing status, counts.
 - [x] Confirm no scraping is needed; document terms.
