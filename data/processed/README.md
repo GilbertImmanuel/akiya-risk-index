@@ -103,3 +103,7 @@ Source: MLIT Real Estate Information Library; MLIT National Land Numerical Infor
 ```bash
 uv run python src/15_akiya_bank.py
 ```
+
+## Case-study candidates
+
+`case_candidates.csv` covers all 1,741 municipalities. It flags the 1,059-unit panel, adds population and fiscal strength, carries the vacancy and market indicators where available, and assigns a provisional archetype hint. It is a selection aid, not a ranking. The selection memo, protocol, and eight case notes are in `../research/case_studies/`. The public page is `../docs/case-studies.qmd`.
