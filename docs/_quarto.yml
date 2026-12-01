@@ -15,6 +15,8 @@ website:
         text: Overview
       - href: map.qmd
         text: Map
+      - href: case-studies.qmd
+        text: Case studies
     right:
       - href: https://github.com/gilbertimmanuel/akiya-risk-index
         text: GitHub

@@ -5,6 +5,19 @@
 
 ---
 
+## 2026-12-01 — Case studies built
+
+- **Action:** Built the Stage E candidate table, selected eight municipalities, wrote the selection memo, protocol, eight case notes, and a cross-case synthesis, and published a public case-studies page.
+- **Selection:** 8 cases in 7 regions: **川崎町** (Fukuoka), **新上五島町** (Nagasaki), **室戸市** (Kochi), **軽井沢町** (Nagano), **会津坂下町** (Fukushima), **山陽小野田市** (Yamaguchi), **神流町** (Gunma), and **中川町** (Hokkaido). Six are in the 1,059 panel; 神流町 and 中川町 are among the 682 towns and villages outside it.
+- **Coverage:** 6 towns or villages and 2 small cities; 2 coverage-gap cases; all six archetypes, including the composition counterexample (軽井沢町) and the active-response case (山陽小野田市).
+- **Findings:** high structural risk clusters with weak fiscal capacity and thin markets; 軽井沢町 shows why total vacancy cannot be the risk measure; akiya banks are common but conversion and capacity differ; a plan is not capacity by itself; the market-lag hypothesis is plausible but not proven because municipal transaction counts are thin.
+- **Design:** The public page uses the existing statistical-atlas system: IBM Plex Serif and Sans, cool survey paper, ruled case sections, a wide selection table, and sticky facts rails. No cards, shadows, all-caps labels, or decorative motion. Desktop and mobile checked with Playwright; the Impeccable detector returned no findings.
+- **Video:** No case required video evidence, so the `watch` skill was not used. The protocol records video as an optional source.
+- **Outputs:** `research/case_studies/README.md`, `protocol.md`, eight case notes, `synthesis.md`; `src/16_case_candidates.py`; `data/processed/case_candidates.csv`; `docs/case-studies.qmd`; `docs/styles.css`, `docs/_quarto.yml`, `docs/index.qmd`.
+- **Next:** akiya-bank municipal list, go/no-go memo, and Phase 1.
+
+---
+
 ## 2026-12-01 — Akiya-bank operator pages retried; still blocked
 
 - **Action:** Retried AtHome `https://www.akiya-athome.jp/government/` and LIFULL `https://www.homes.co.jp/akiyabank/towns/` with both httpx and Playwright.

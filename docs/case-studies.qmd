@@ -1,0 +1,294 @@
+---
+title: "Case studies"
+subtitle: "Eight small municipalities, eight vacancy trajectories"
+description: "Eight municipal case studies on structural housing vacancy, market demand, fiscal capacity, and local response in Japan."
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+::: {.case-page}
+
+These eight cases show how structural vacancy, market demand, fiscal capacity, and local response differ across small municipalities. Six are in the 1,059-unit national panel. Two are among the 682 towns and villages outside it. They are illustrative, not a representative sample.
+
+The national map shows where risk is concentrated. The cases show what the map cannot: how the stock is measured, whether the local market is deep enough to read, what the municipality is doing, and where the data stop.
+
+::: {.case-table-wrap}
+| Municipality | Prefecture | Archetype | Population 2025 | Dilapidated rate 2023 | Total vacancy 2023 | Fiscal strength | Panel |
+|---|---|---:|---:|---:|---:|---:|---|
+| [川崎町](#kawasaki) | Fukuoka | A, D, E | 13,470 | 12.25% | 31.05% | 0.30 | Panel |
+| [新上五島町](#shinkamigoto) | Nagasaki | A, D | 15,524 | 11.89% | 31.63% | 0.22 | Panel |
+| [室戸市](#muroto) | Kochi | A | 9,650 | 9.11% | 32.14% | 0.22 | Panel |
+| [軽井沢町](#karuizawa) | Nagano | C | 18,465 | 0.77% | 70.38% | 1.50 | Panel |
+| [会津坂下町](#aizubange) | Fukushima | B, E | 13,578 | 4.05% | 14.08% | 0.37 | Panel |
+| [山陽小野田市](#sanyo-onoda) | Yamaguchi | B, E | 56,571 | 3.62% | 16.67% | 0.56 | Panel |
+| [神流町](#kanna) | Gunma | F | 1,298 | n/a | n/a | 0.14 | Gap |
+| [中川町](#nakagawa) | Hokkaido | F | 1,230 | n/a | n/a | 0.11 | Gap |
+:::
+
+<p class="case-legend">Archetypes: A high risk and weak capacity; B market lag; C composition or second homes; D rapid deterioration; E active response; F coverage gap. “Gap” means outside the 1,059-unit national survey. “n/a” means the national source does not cover the municipality.</p>
+
+::: {.case}
+<div class="case-number" aria-hidden="true">01</div>
+
+::: {.case-main}
+## 川崎町, Fukuoka {#kawasaki}
+
+<p class="case-standfirst">The highest structural risk in the panel, a weak fiscal base, and an akiya bank that moved very few houses.</p>
+
+川崎町 has a **12.25%** dilapidated other-vacancy rate, up **8.48 percentage points** from 2018. That is the highest rate and the largest increase in the 1,059-unit panel. The total vacancy rate is 31.05%, so the structural measure is not just a composition effect.
+
+The market is thin: 13 reported transactions in 2023 and a 3.6% fall in matched land prices. The town's fiscal strength is 0.30. The local response is a bank and a 2018 public-private project. The project surveyed 224 relatively good-condition vacant houses, received 79 responses, and obtained 2 consents for agent introduction. The bank is real; the conversion is small.
+
+The case weakens the idea that an akiya bank is a leading indicator of lower risk. It can be a small administrative response to a large problem at the same time.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/01_kawasaki_fukuoka.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 川崎町">
+<dl>
+<div><dt>Population</dt><dd>13,470</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−11.2%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>12.25%</dd></div>
+<div><dt>Change, 2018–2023</dt><dd>+8.48 pp</dd></div>
+<div><dt>Total vacancy</dt><dd>31.05%</dd></div>
+<div><dt>Fiscal strength</dt><dd>0.30</dd></div>
+<div><dt>Transactions</dt><dd>13</dd></div>
+<div><dt>Panel</dt><dd>Yes</dd></div>
+</dl>
+</aside>
+:::
+
+::: {.case}
+<div class="case-number" aria-hidden="true">02</div>
+
+::: {.case-main}
+## 新上五島町, Nagasaki {#shinkamigoto}
+
+<p class="case-standfirst">A remote island town with a high rate, a large increase, weak capacity, and a detailed local survey.</p>
+
+新上五島町 has an **11.89%** dilapidated rate and a **+5.23 percentage point** increase. The total vacancy rate is 31.63%. The town has no heavy-rail station, a fiscal strength of 0.22, and a population decline of 11.3% since 2020.
+
+The town's 2022 plan is based on a 2020 survey that estimated 1,652 vacant houses, including 139 rank D houses and 582 rank C houses. The bank reported 36 registrations and 25 contracts by September 2021. The plan includes renovation and demolition subsidies. This is a substantive response with limited fiscal room.
+
+Matched land prices fell 11.2% on 30 transactions. The market is not ignoring the risk; it is thin and weak. The case shows the national measure and the local administrative reality pointing in the same direction.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/02_shinkamigoto_nagasaki.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 新上五島町">
+<dl>
+<div><dt>Population</dt><dd>15,524</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−11.3%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>11.89%</dd></div>
+<div><dt>Change, 2018–2023</dt><dd>+5.23 pp</dd></div>
+<div><dt>Total vacancy</dt><dd>31.63%</dd></div>
+<div><dt>Fiscal strength</dt><dd>0.22</dd></div>
+<div><dt>Transactions</dt><dd>30</dd></div>
+<div><dt>Panel</dt><dd>Yes</dd></div>
+</dl>
+</aside>
+:::
+
+::: {.case}
+<div class="case-number" aria-hidden="true">03</div>
+
+::: {.case-main}
+## 室戸市, Kochi {#muroto}
+
+<p class="case-standfirst">A high rate that fell, no station, and a bank with more listings than the market can absorb.</p>
+
+室戸市 has a **9.11%** dilapidated rate, down **3.21 percentage points** from 2018. The total vacancy rate is 32.14%. The city has no heavy-rail station, a fiscal strength of 0.22, and a population decline of 17.8% since 2020.
+
+The akiya bank lists **83 properties**, with application forms, renovation subsidies, and furniture-disposal support. Seven reported transactions in 2023 and a 7.7% fall in matched land prices show how thin the market is.
+
+The falling measured rate should not be read as success. The national survey excludes `廃屋`, so the worst structures can leave the count. Without local demolition or `廃屋` data, the cause is unknown. The case is a warning against treating a falling rate as improvement.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/03_muroto_kochi.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 室戸市">
+<dl>
+<div><dt>Population</dt><dd>9,650</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−17.8%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>9.11%</dd></div>
+<div><dt>Change, 2018–2023</dt><dd>−3.21 pp</dd></div>
+<div><dt>Total vacancy</dt><dd>32.14%</dd></div>
+<div><dt>Fiscal strength</dt><dd>0.22</dd></div>
+<div><dt>Transactions</dt><dd>7</dd></div>
+<div><dt>Panel</dt><dd>Yes</dd></div>
+</dl>
+</aside>
+:::
+
+::: {.case}
+<div class="case-number" aria-hidden="true">04</div>
+
+::: {.case-main}
+## 軽井沢町, Nagano {#karuizawa}
+
+<p class="case-standfirst">A 70% vacancy rate that is mostly second homes, and a 0.77% structural risk rate.</p>
+
+軽井沢町 has a **70.38%** total vacancy rate, the highest in the panel. Its dilapidated other-vacancy rate is **0.77%**. Most of the vacant stock is second homes. A 2024 Asahi Shimbun article reports 68.23% vacancy for the same reason, with a different calculation.
+
+The market is active: 291 reported transactions in 2023 and 10.2 transactions per 1,000 dwellings. Fiscal strength is 1.50. The town's response is a dangerous-building ordinance and a private villa bank that matches historic properties with buyers who will maintain them. There is no conventional akiya bank.
+
+The case is the composition trap. Ranking on total vacancy would put 軽井沢町 at the top of the national risk list. The structural measure puts it near the bottom. The map's headline risk measure is the right one.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/04_karuizawa_nagano.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 軽井沢町">
+<dl>
+<div><dt>Population</dt><dd>18,465</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−3.8%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>0.77%</dd></div>
+<div><dt>Change, 2018–2023</dt><dd>−0.58 pp</dd></div>
+<div><dt>Total vacancy</dt><dd>70.38%</dd></div>
+<div><dt>Fiscal strength</dt><dd>1.50</dd></div>
+<div><dt>Transactions</dt><dd>291</dd></div>
+<div><dt>Panel</dt><dd>Yes</dd></div>
+</dl>
+</aside>
+:::
+
+::: {.case}
+<div class="case-number" aria-hidden="true">05</div>
+
+::: {.case-main}
+## 会津坂下町, Fukushima {#aizubange}
+
+<p class="case-standfirst">A positive land-price signal built on seven transactions, and a bank that is easier to see than the market.</p>
+
+会津坂下町 has a **4.05%** dilapidated rate, up **1.99 percentage points** from 2018. The total vacancy rate is 14.08%. The town has a bank, a current vacant-house plan, and a demolition subsidy of up to 1,000,000 yen for specific cases.
+
+The matched land-price change is **+12.37%**, but it is based on **7** reported transactions. That is not a broad market signal. The positive change may reflect a few better sites, a change in the transaction mix, or genuine demand. The population is falling by 9.9% and fiscal strength is 0.37.
+
+The case is the clearest apparent market lag in the set, but the evidence is too thin to support a confident claim. It is a warning for the index: a price change on a handful of transactions should not drive a score.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/05_aizubange_fukushima.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 会津坂下町">
+<dl>
+<div><dt>Population</dt><dd>13,578</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−9.9%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>4.05%</dd></div>
+<div><dt>Change, 2018–2023</dt><dd>+1.99 pp</dd></div>
+<div><dt>Total vacancy</dt><dd>14.08%</dd></div>
+<div><dt>Fiscal strength</dt><dd>0.37</dd></div>
+<div><dt>Transactions</dt><dd>7</dd></div>
+<div><dt>Panel</dt><dd>Yes</dd></div>
+</dl>
+</aside>
+:::
+
+::: {.case}
+<div class="case-number" aria-hidden="true">06</div>
+
+::: {.case-main}
+## 山陽小野田市, Yamaguchi {#sanyo-onoda}
+
+<p class="case-standfirst">A small city with a functioning market and the strongest local response in the set.</p>
+
+山陽小野田市 has a **3.62%** dilapidated rate, up **1.61 percentage points** from 2018. Total vacancy is 16.67%. The city has 72 reported transactions, a small positive land-price change, and a rail network. Fiscal strength is 0.56.
+
+The 2024 plan covers use, management, and removal. It sets activity indicators, opened a local platform with real estate, architecture, legal, and welfare organizations, and runs a bank with renovation, furniture-disposal, and removal subsidies. The local 2022 survey found 2,338 vacant houses, with 4.23% in the D and E condition ranks.
+
+The case is a counterweight to the idea that high capacity means low risk. The measured rate is rising even with a strong response. The response may be preventing worse outcomes, but the panel cannot show that.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/06_sanyo_onoda_yamaguchi.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 山陽小野田市">
+<dl>
+<div><dt>Population</dt><dd>56,571</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−6.2%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>3.62%</dd></div>
+<div><dt>Change, 2018–2023</dt><dd>+1.61 pp</dd></div>
+<div><dt>Total vacancy</dt><dd>16.67%</dd></div>
+<div><dt>Fiscal strength</dt><dd>0.56</dd></div>
+<div><dt>Transactions</dt><dd>72</dd></div>
+<div><dt>Panel</dt><dd>Yes</dd></div>
+</dl>
+</aside>
+:::
+
+::: {.case}
+<div class="case-number" aria-hidden="true">07</div>
+
+::: {.case-main}
+## 神流町, Gunma {#kanna}
+
+<p class="case-standfirst">A village outside the national survey, with a 21% population decline and a two-listing bank.</p>
+
+神流町 is one of the **682 towns and villages outside the 2023 national survey**. There is no comparable dilapidated rate. The population is 1,298, down 21.1% since 2020, and fiscal strength is 0.14. The village's depopulation plan projects a population of 534 by 2045.
+
+The village runs a small akiya bank with two listed properties. The bank and the depopulation plan are real local institutions, but they are small and the fiscal base is very weak. A current municipal vacant-house plan was not located in this pass.
+
+The case is a coverage-extension note, not a measured risk estimate. It shows that the 682 missing places are not uniformly without local policy; they are outside the national survey, and their local data are uneven.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/07_kanna_gunma.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 神流町">
+<dl>
+<div><dt>Population</dt><dd>1,298</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−21.1%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>n/a</dd></div>
+<div><dt>Total vacancy</dt><dd>n/a</dd></div>
+<div><dt>Fiscal strength</dt><dd>0.14</dd></div>
+<div><dt>Bank listings</dt><dd>2</dd></div>
+<div><dt>Panel</dt><dd>Gap</dd></div>
+</dl>
+</aside>
+:::
+
+::: {.case}
+<div class="case-number" aria-hidden="true">08</div>
+
+::: {.case-main}
+## 中川町, Hokkaido {#nakagawa}
+
+<p class="case-standfirst">A current plan and a prefectural bank in a town with a 0.11 fiscal strength index.</p>
+
+中川町 is outside the 2023 national survey, so there is no comparable dilapidated rate. The population is 1,230, down 19.5% since 2020, and fiscal strength is **0.11**, the lowest in the set.
+
+The town adopted a vacant-house plan in March 2023. The plan covers prevention, management, use, and dangerous houses, and it relies on the Hokkaido vacant-house bank rather than a municipal bank. It says it will consider a demolition subsidy. The plan is current, but the town's capacity to implement it is very limited.
+
+The case shows that plan existence is not capacity. A small municipality can have a current plan and still be invisible in the national survey and constrained by a very weak fiscal base.
+
+<p class="case-link"><a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/08_nakagawa_hokkaido.md">Read the full case note</a></p>
+:::
+
+<aside class="case-facts" aria-label="Key indicators for 中川町">
+<dl>
+<div><dt>Population</dt><dd>1,230</dd></div>
+<div><dt>Change, 2020–2025</dt><dd>−19.5%</dd></div>
+<div><dt>Dilapidated rate</dt><dd>n/a</dd></div>
+<div><dt>Total vacancy</dt><dd>n/a</dd></div>
+<div><dt>Fiscal strength</dt><dd>0.11</dd></div>
+<div><dt>Plan</dt><dd>2023</dd></div>
+<div><dt>Panel</dt><dd>Gap</dd></div>
+</dl>
+</aside>
+:::
+
+## What the cases show
+
+**High risk is not one condition.** 川崎町, 新上五島町, and 室戸市 share a high dilapidated rate, weak fiscal capacity, and a thin market. 軽井沢町 has a 70% total vacancy rate and a 0.77% structural risk rate. Total vacancy alone would misrank it.
+
+**The market is thinnest where the risk is highest.** The high-risk cases have 7 to 30 reported transactions. A price change built on a handful of sales is a hint, not a finding. 会津坂下町's +12.4% change on 7 transactions is the clearest example.
+
+**Akiya banks are common; conversion and capacity are not.** Seven of the eight cases have a bank or use a prefectural bank. The difference is how many owners consent, how many listings convert, and whether the municipality has staff and budget to follow up.
+
+**The coverage gap is a measurement gap.** 神流町 and 中川町 have local institutions, but no national vacancy rate. The 682 towns and villages outside the survey are not an empty map; they are a part of the country the panel cannot measure.
+
+## Limits
+
+The cases were selected for archetype coverage, not representativeness. High-risk places are overrepresented by design. The evidence is desk-based, local documents are dated, and some cases lack a current plan or a local vacancy count. The two coverage-gap cases do not represent all 682 missing municipalities. The cases illustrate mechanisms; they do not estimate causal effects. Local documents are summarized and linked, not reproduced.
+
+<p class="case-method">Method: <a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/README.md">selection memo</a> and <a href="https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/case_studies/protocol.md">protocol</a>. Data: 2023 Housing and Land Survey, 2025 Census, FY2022 local finance survey, KSJ N02 and S12, MLIT L01 and XIT001, and local government documents. All sources and dates are in the full case notes.</p>
+
+:::

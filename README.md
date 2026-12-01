@@ -5,8 +5,8 @@ structural vacancy is accumulating, what distinguishes places with different
 trajectories, and whether local housing markets already reflect the risk.
 
 **Status:** Phase 0 in progress. The public municipal map, 2018/2023 market
-panel, and akiya-bank national aggregates are built. Next: akiya-bank municipal
-participation, case studies, and the index.
+panel, akiya-bank national aggregates, and eight case studies are built. Next:
+akiya-bank municipal participation and the index.
 
 ---
 
@@ -16,6 +16,8 @@ participation, case studies, and the index.
 - A **risk index** focused on dilapidated “other vacant” housing, with separate
   lenses for activation potential and municipal response capacity.
 - An **interactive map and report** aimed at researchers and policymakers.
+- **Eight small-municipality case studies** that explain how the patterns on
+  the map actually work.
 - **Not** a property-level prediction tool, a causal evaluation of the 2023
   Vacant Houses Act, or investment advice.
 

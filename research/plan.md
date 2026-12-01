@@ -29,12 +29,12 @@
 - Public map v1: 1,059 features, six fixed-break indicators, Leaflet, Lighthouse 100.
 - Market data: 2018/2023 XIT001 transactions; L01/L02 land prices; 2,118-row panel; 62.5% strict coverage.
 - Akiya-bank aggregates: 53-month national trend and 47 prefecture rates.
+- Case studies: 8 municipalities, 2 outside the panel, all six archetypes.
 - Public GitHub repository and GitHub Pages site.
 
 **Remaining**
 
 - Akiya-bank municipal participation list (blocked: AtHome maintenance, LIFULL CloudFront).
-- Case studies.
 - Go/no-go memo.
 - Phase 1 index, validation, and publication.
 
@@ -108,18 +108,21 @@ Independent of the MLIT data; can run alongside Stage C.
 
 ---
 
-### Stage E — Case studies
+### Stage E — Case studies — **complete**
 
 After market data, so selection uses the full risk/activation/capacity picture.
 
-- [ ] Build a provisional archetype shortlist.
-- [ ] Select 6–8 municipalities covering the required archetypes.
-- [ ] Check local data and document availability.
-- [ ] Write the case-study protocol.
-- [ ] Start local document collection.
-- [ ] Draft case-study notes.
+- [x] Build a provisional archetype shortlist.
+- [x] Select 6–8 municipalities covering the required archetypes.
+- [x] Check local data and document availability.
+- [x] Write the case-study protocol.
+- [x] Start local document collection.
+- [x] Draft case-study notes.
+- [x] Build the public case-studies page.
 
-**Output:** shortlist, protocol, and case-study notes.
+**Result:** **8 cases** in **7 regions**: 6 towns or villages and 2 small cities, including **2 of the 682 towns and villages outside the national survey**. All six archetypes are covered: high risk and weak capacity, market lag, composition or second homes, rapid deterioration, active response, and coverage gap. The selection memo, protocol, eight notes, and cross-case synthesis are in `research/case_studies/`. The public page is `docs/case-studies.qmd`.
+
+**Outputs:** `research/case_studies/README.md`, `protocol.md`, `01_kawasaki_fukuoka.md` through `08_nakagawa_hokkaido.md`, `synthesis.md`; `src/16_case_candidates.py`; `data/processed/case_candidates.csv`; `docs/case-studies.qmd`.
 
 ---
 
@@ -127,11 +130,11 @@ After market data, so selection uses the full risk/activation/capacity picture.
 
 The Phase 0 gate.
 
-- [ ] Check join coverage across vacancy, census, and fiscal: target ≥90%.
-- [ ] Check market coverage: target ≥60%, or a defensible pooling strategy.
-- [ ] Record the 2013/2008 comparability decision.
-- [ ] Confirm akiya-bank participation is compilable without scraping.
-- [ ] Confirm 6–8 case studies are feasible.
+- [x] Check join coverage across vacancy, census, and fiscal: target ≥90%. **1,036/1,059 fiscal; 97.8%.**
+- [x] Check market coverage: target ≥60%, or a defensible pooling strategy. **62.5% strict; 100% any market.**
+- [x] Record the 2013/2008 comparability decision.
+- [ ] Confirm akiya-bank participation is compilable without scraping. **Aggregates yes; municipal list blocked.**
+- [x] Confirm 6–8 case studies are feasible. **8 built.**
 - [ ] Revise scope if any gate fails.
 - [ ] Write `docs/phase0_go_no_go.md`.
 
@@ -208,7 +211,7 @@ The Phase 0 gate.
 | **M3 — Public map v1** | **Complete** | 1,059 features; six indicators; simplified boundaries; Lighthouse 100. |
 | **M4 — Market panel** | **Complete** | 2,118 rows; 62.5% strict coverage; 100% any market data; pilot/full decision made. |
 | **M5 — Akiya-bank participation** | **Partial** | National trend and prefecture rates complete; municipal list blocked; no scraping. |
-| **M6 — Case studies** | Stage E | 6–8 municipalities selected; protocol and notes. |
+| **M6 — Case studies** | **Complete** | 8 municipalities, 2 outside the panel, 7 regions, all six archetypes; notes and public page. |
 | **M7 — Go/no-go** | Stage F | All criteria assessed; scope confirmed or revised. |
 | **M8 — Index v1** | Phase 1b | Risk/activation/capacity indices; weights; uncertainty. |
 | **M9 — Validation + archetypes** | Phase 1c | Market-lag tests; akiya-bank signal; case studies; archetype tables. |
