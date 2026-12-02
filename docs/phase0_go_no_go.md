@@ -143,8 +143,8 @@ Phase 1 will be judged on these points:
 
 ## Decision record
 
-- **Decision proposed:** Conditional go.
+- **Decision:** Conditional go.
 - **Decision owner:** Project owner.
-- **Approval:** Pending a dated approval of this memo. The 2026-12-02 instruction authorized Stage F, not the decision.
+- **Approval:** Approved on 2026-12-02 after review and publication.
 - **Review:** Fresh-context review on 2026-12-02. The P1 and P2 findings are addressed in this revision; P3 items are resolved or noted.
 - **Revisit:** If any trigger in "What would change the decision" occurs.

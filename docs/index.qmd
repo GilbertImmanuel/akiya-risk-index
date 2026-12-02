@@ -5,7 +5,7 @@ description: "A reproducible municipal study of housing vacancy, population chan
 ---
 
 ::: {.callout-note}
-## Status: Phase 0 complete, conditional go
+## Status: Phase 0 complete, conditional go approved
 
 The municipal map, 2018/2023 market panel, akiya-bank national aggregates, eight case studies, and the go/no-go memo are built. The municipal akiya-bank list remains blocked, so Phase 1 excludes the municipal participation dummy. The index and validation are next.
 :::

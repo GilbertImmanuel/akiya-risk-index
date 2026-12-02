@@ -138,7 +138,7 @@ The Phase 0 gate.
 - [x] Revise scope if any gate fails. **No core gate failed; conditional go.**
 - [x] Write `docs/phase0_go_no_go.md`.
 
-**Decision:** Conditional go. The akiya-bank gate is partial. Phase 1 excludes the municipal dummy until a current list gives a definitive status for at least 1,006 of 1,059 units.
+**Decision:** Conditional go, approved 2026-12-02. The akiya-bank gate is partial. Phase 1 excludes the municipal dummy until a current list gives a definitive status for at least 1,006 of 1,059 units.
 
 **Output:** `docs/phase0_go_no_go.md`.
 
