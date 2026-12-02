@@ -108,6 +108,6 @@ Where sources conflict, record both and explain the discrepancy. Do not convert 
 
 ## Next milestone
 
-**Phase 0 go/no-go:** **conditional go, approved 2026-12-02**. Vacancy, total dwellings, proper rates, the 2018-2023 crosswalk, 2013/2008 context, 2025 Census, FY2022 fiscal capacity, accessibility v0, the public map, the 2018/2023 market panel, the akiya-bank national/prefecture aggregates, and eight case studies are built. The municipal akiya-bank list is blocked on the operator pages, so Phase 1 excludes the municipal participation dummy. Next: **Phase 1 - index, validation, and publication**. See `../docs/phase0_go_no_go.md`.
+**Phase 0 go/no-go:** **conditional go, approved 2026-12-02**. Vacancy, total dwellings, proper rates, the 2018-2023 crosswalk, 2013/2008 context, 2025 Census, FY2022 fiscal capacity, accessibility v0, the public map, the 2018/2023 market panel, the akiya-bank national/prefecture aggregates, and eight case studies are built. The municipal akiya-bank list is blocked on the operator pages, so Phase 1 excludes the municipal participation dummy. Next: **Phase 1 - index, validation, and publication**. See `../docs/phase0_go_no_go.md` and the proposed `phase1-design.md`.
 
 See `plan.md` for the full Phase 0/1 plan, milestones, data schema, risks, and go/no-go criteria.

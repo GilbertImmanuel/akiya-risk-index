@@ -5,6 +5,19 @@
 
 ---
 
+## 2026-12-02 — Phase 1 design
+
+- **Action:** Ran the Phase 1 design flow with four fresh-context Goldfish reviews, a source audit, a design document, and a pre-registration file.
+- **Source audit:** Housing starts cover 815/1,059 units and 0/244 towns and villages, so the scored pressure lens is deferred. IPSS projections cover 1,728 municipalities. Plan adoption is a summary PDF; support corporations cover 103 municipalities. L01/L02 2024, 2025, and 2026 and XIT001 2024/2025 are available.
+- **Design:** v1 is a risk and market-adjustment atlas. Headline is the 2023 dilapidated other-vacant rate with a 20-dwelling minimum. Risk covers 1,046 units; persistence covers 1,040; 13 units are insufficient evidence. H3a uses the 2018 risk to predict 2018-2023 change (n=663). H3b uses the 2023 risk to predict 2024-2026 L01 change and 2024-2025 transaction change, with a 398-unit coverage gate. The policy typology is replaced by a 3 risk by 4 outcome partition on all 1,059 units. Pressure scoring and the typology move to v1.1.
+- **High-risk definition:** trend-inclusive, 106 units, 30 strict, 76 thin. Level-only is 67, 15 strict, 52 thin.
+- **Map:** one new market-change mode, class-only GeoJSON, columnar `index.json`, two hatch patterns, 682 coverage banner, special-ward fiscal not available. Data payload budget 1.8 MB raw and 0.35 MB gzip.
+- **Reviews:** four brainstorm reviews and three design reviews found H3 timing and sign errors, the empty typology, the 29-town survivor cohort, map payload issues, and missing implementation contracts. The design incorporates the fixes.
+- **Outputs:** `research/phase1-design.md`; `research/phase1-pre-registration.md`; `outputs/pre_registration_hash.txt`; `research/plan.md` update.
+- **Next:** owner sign-off, then Phase 1 implementation.
+
+---
+
 ## 2026-12-02 — Stage F gate check and memo
 
 - **Action:** Verified every Phase 0 gate against the processed files, reran the akiya-bank check, and wrote the Stage F go/no-go memo.

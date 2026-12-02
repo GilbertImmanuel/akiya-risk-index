@@ -148,39 +148,38 @@ The Phase 0 gate.
 
 ### 1a. Panel build
 
-- [ ] Join vacancy, census, fiscal, accessibility, market, and akiya-bank data.
-- [ ] Add IPSS projections and housing starts; build the demolition proxy.
+- [ ] Join vacancy, dwellings, census, fiscal, accessibility, and market data.
+- [ ] Add risk counts, risk rate, 20-dwelling flag, 2018 persistence rate, and survivor flags.
+- [ ] Add strict market, thin market, forward market, and 2023-only flags.
 - [ ] QA missingness, outliers, duplicate codes, and boundary changes.
 - [ ] Write the data dictionary and QA report.
-- [ ] Output `panel_v1.parquet` (or CSV).
+- [ ] Output `panel_v1.csv`.
 
-### 1b. Index construction
+### 1b. Index and market tests
 
-- [ ] Current-risk sub-index: dilapidated “other vacant,” other-vacant rate, detached share, persistence.
-- [ ] Pressure sub-index: population, ageing, households, migration, dwelling growth, old stock, demolition proxy.
-- [ ] Activation sub-index: station density, market level/change, transaction liquidity, migration, DID share.
-- [ ] Capacity overlay: fiscal strength, plan adoption, support corporations.
-- [ ] Equal weights headline; PCA and policy weights as sensitivity.
-- [ ] Uncertainty and rank stability.
-- [ ] Output `index_v1.csv`, sensitivity report, methodology note.
+- [ ] Headline risk: 2023 dilapidated “other vacant” rate, minimum 20 dwellings.
+- [ ] H3a: 2018 risk to 2018–2023 L01 change, n = 663.
+- [ ] H3b: 2023 risk to 2024–2026 L01 change and 2024–2025 transaction change.
+- [ ] Descriptive activation, fiscal strength, and demographic context.
+- [ ] 3 risk by 4 outcome partition table, not a policy typology.
+- [ ] Output `index_v1.csv`, `outputs/validation_report.md`, `outputs/market_partition.csv`.
 
-### 1c. Validation and typology
+### 1c. Validation and coverage
 
-- [ ] Market-lag test: risk versus 2018–2023 and 2023–2026 price/transaction changes.
-- [ ] Akiya-bank signal: participation/listing intensity versus risk, conditional on accessibility.
-- [ ] Policy designations: prefecture-level context and case studies.
-- [ ] Typology: risk × activation, risk × capacity, price level × price change.
-- [ ] Integrate case-study evidence.
-- [ ] Output validation report and archetype tables.
+- [ ] H3b coverage gate: 398 units or no lag test.
+- [ ] L02 robustness, prefecture-clustered errors, equal and matched-site weights.
+- [ ] Rank stability and approximate survey band.
+- [ ] 682 coverage appendix, 29 dropped towns, 23 special wards, 397 thin units, 2 2023-only units.
+- [ ] Output validation report and coverage appendix.
 
 ### 1d. Publication v1
 
-- [ ] Map v2 with risk, pressure, activation, capacity, and archetype layers.
-- [ ] Uncertainty and insufficient-evidence hatching.
-- [ ] Scatter plots: risk versus price momentum; risk versus fiscal capacity.
-- [ ] Tables: top/bottom, archetypes, case studies.
+- [ ] Map v2 with one new market-change mode and two hatch patterns.
+- [ ] Columnar `index.json`; hard data payload check.
+- [ ] Scatter plots: H3a 2018 risk vs 2018–2023 change; H3b 2023 risk vs 2024–2026 change.
+- [ ] Tables: risk distribution, market partition, coverage, case-study summary.
 - [ ] Report: 10–15 pages plus methodology and caveats.
-- [ ] Open data/code: panel, codebook, scripts, licences.
+- [ ] Open data/code: panel, index, codebook, scripts, licences, pre-registration hash.
 - [ ] Public v1 release.
 
 ---
@@ -215,9 +214,9 @@ The Phase 0 gate.
 | **M5 — Akiya-bank participation** | **Partial** | National trend and prefecture rates complete; municipal list blocked; no scraping. |
 | **M6 — Case studies** | **Complete** | 8 municipalities, 2 outside the panel, 7 regions, all six archetypes; notes and public page. |
 | **M7 — Go/no-go** | **Complete** | Conditional go; all gates assessed; akiya-bank partial; Phase 1 scope confirmed. |
-| **M8 — Index v1** | Phase 1b | Risk/activation/capacity indices; weights; uncertainty. |
-| **M9 — Validation + archetypes** | Phase 1c | Market-lag tests; akiya-bank signal; case studies; archetype tables. |
-| **M10 — Public v1** | Phase 1d | Map, report, open data/code, methodology, caveats. |
+| **M8 — Index v1** | Phase 1b | 2023 risk measure; H3a and H3b; descriptive context; partition table. |
+| **M9 — Validation + coverage** | Phase 1c | Market-lag tests; coverage appendix; uncertainty; no typology. |
+| **M10 — Public v1** | Phase 1d | Map one new mode, report, open data/code, methodology, pre-registration. |
 
 ---
 

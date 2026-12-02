@@ -1,0 +1,4 @@
+file: research/phase1-pre-registration.md
+sha256: CE6A424D0F1957537F1A7888DF0419CB8318DD24F3ABD98240E9631C82AEA551
+date: 2026-12-02
+note: model and sample frozen before the first H3a/H3b run
