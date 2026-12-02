@@ -14,7 +14,8 @@
 - **Map:** one new market-change mode, class-only GeoJSON, columnar `index.json`, two hatch patterns, 682 coverage banner, special-ward fiscal not available. Data payload budget 1.8 MB raw and 0.35 MB gzip.
 - **Reviews:** four brainstorm reviews and three design reviews found H3 timing and sign errors, the empty typology, the 29-town survivor cohort, map payload issues, and missing implementation contracts. The design incorporates the fixes.
 - **Outputs:** `research/phase1-design.md`; `research/phase1-pre-registration.md`; `outputs/pre_registration_hash.txt`; `research/plan.md` update.
-- **Next:** owner sign-off, then Phase 1 implementation.
+- **Approval:** approved by the project owner on 2026-12-02.
+- **Next:** Phase 1 implementation.
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Author:** GilbertImmanuel
 **Date:** 2026-12-02
-**Status:** Proposed for owner sign-off
+**Status:** Approved by the project owner on 2026-12-02
 **Scope:** 1,059 municipal units; 2018 to 2023 vacancy core; 2024 to 2026 market-lag test
 
 ## 1. Decision summary
@@ -847,6 +847,6 @@ The forward pull has five working days. The report has three weeks. If the forwa
 
 - **Decision:** Phase 1 v1 is a risk and market-adjustment atlas. Pressure scoring and the policy typology move to v1.1.
 - **Decision owner:** Project owner.
-- **Status:** Proposed. Approval pending.
+- **Status:** Approved by the project owner on 2026-12-02.
 - **Reason:** The four-lens design was not defensible with the available data and time. The smaller v1 answers the primary question and keeps the Stage F conditions.
 - **Revisit:** If the forward market coverage fails, if the akiya list arrives before 2027-01-08, or if the owner wants the pressure lens in v1.

@@ -147,5 +147,5 @@ Phase 1 will be judged on these points:
 - **Decision owner:** Project owner.
 - **Approval:** Approved on 2026-12-02 after review and publication.
 - **Review:** Fresh-context review on 2026-12-02. The P1 and P2 findings are addressed in this revision; P3 items are resolved or noted.
-- **Phase 1 design:** [research/phase1-design.md](https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/phase1-design.md), proposed.
+- **Phase 1 design:** [research/phase1-design.md](https://github.com/GilbertImmanuel/akiya-risk-index/blob/main/research/phase1-design.md), approved 2026-12-02.
 - **Revisit:** If any trigger in "What would change the decision" occurs.

@@ -146,6 +146,8 @@ The Phase 0 gate.
 
 ## 4. Phase 1 — Build, validate, publish
 
+**Design approved:** 2026-12-02. `phase1-design.md`; pre-registration `phase1-pre-registration.md`.
+
 ### 1a. Panel build
 
 - [ ] Join vacancy, dwellings, census, fiscal, accessibility, and market data.
