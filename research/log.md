@@ -15,6 +15,7 @@
 - **Decision:** Conditional go. Five of six gates pass; the akiya-bank gate is partial. Phase 1 excludes the municipal akiya-bank dummy until a current list gives a definitive status for at least 1,006 of the 1,059 units.
 - **Review:** A fresh-context adversarial review found five P1 and fifteen P2 findings. The memo and case-study files were revised for the market-sample attribution, 2018 coverage, strict thin-cell rule, 95% guardrail, exact 682 denominators, special-ward fiscal gap, 神流町 classification, schedule, and decision record. The review is in local `memory/reviews/stage-f-goldfish.md`.
 - **Outputs:** `docs/phase0_go_no_go.md`; corrected `research/case_studies/05_aizubange_fukushima.md`, `synthesis.md`, `README.md`, `07_kanna_gunma.md`; `docs/case-studies.qmd`.
+- **Commits:** `dc14cfa` (case-study corrections), `ef212a6` (memo); pushed to `main`.
 - **Next:** explicit project-owner sign-off, then Phase 1 design.
 
 ---
