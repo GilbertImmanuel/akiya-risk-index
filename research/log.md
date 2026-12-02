@@ -16,7 +16,8 @@
 - **Review:** A fresh-context adversarial review found five P1 and fifteen P2 findings. The memo and case-study files were revised for the market-sample attribution, 2018 coverage, strict thin-cell rule, 95% guardrail, exact 682 denominators, special-ward fiscal gap, 神流町 classification, schedule, and decision record. The review is in local `memory/reviews/stage-f-goldfish.md`.
 - **Outputs:** `docs/phase0_go_no_go.md`; corrected `research/case_studies/05_aizubange_fukushima.md`, `synthesis.md`, `README.md`, `07_kanna_gunma.md`; `docs/case-studies.qmd`.
 - **Commits:** `dc14cfa` (case-study corrections), `ef212a6` (memo); pushed to `main`.
-- **Next:** explicit project-owner sign-off, then Phase 1 design.
+- **Approval:** approved by the project owner on 2026-12-02.
+- **Next:** Phase 1 design.
 
 ---
 
