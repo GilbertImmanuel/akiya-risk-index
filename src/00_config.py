@@ -31,6 +31,9 @@ load_dotenv(ROOT / ".env")
 ESTAT_APP_ID = os.getenv("ESTAT_APP_ID", "")
 REINFOLIB_API_KEY = os.getenv("REINFOLIB_API_KEY", "")
 
+# Fixed seed for bootstrap and any other resampling in Phase 1.
+RANDOM_SEED = 20261202
+
 # Primary survey tables. Confirm exact file IDs in Phase 0.
 VACANCY_TABLES = {
     2023: "34-2",

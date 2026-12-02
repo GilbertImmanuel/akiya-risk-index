@@ -68,6 +68,8 @@ uv run pytest
 
 Raw downloads are git-ignored. The manifests `data/raw/reinfolib_manifest.json` and `data/raw/ksj_manifest.json` are committed. The processed CSVs are committed.
 
+Forward raw data for H3b are downloaded but are not yet in `market_panel.csv`. L01 and L02 2024 and 2026, and XIT001 2024 and 2025, are in `data/raw/`. Sprint 1 builds `market_panel_forward.csv` from them. The field-map check and coverage counts are in `../outputs/sprint0_forward_market_check.md`.
+
 ### Attribution
 
 Source: MLIT Real Estate Information Library; MLIT National Land Numerical Information L01 and L02; Statistics Bureau of Japan for total dwellings.

@@ -1408,5 +1408,1415 @@
     "sha256": "6C6975A174F1A65CB6620B75796AEE3982BCFC0F47215F8E894E7D92B55FD91D",
     "records": 1964,
     "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_01_2024": {
+    "filename": "reinfolib_XIT001_01_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "01",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 9267881,
+    "sha256": "B4CD540DDB9CF99111F5CB50C1BCA72CEF305A521E42888D8A39E8F33617285E",
+    "records": 14206,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_01_2025": {
+    "filename": "reinfolib_XIT001_01_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "01",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 8958859,
+    "sha256": "DC2DBB1A4F71891F43C337C85216992B5C81A4798514AEC429CDEF619ADC9690",
+    "records": 13692,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_02_2024": {
+    "filename": "reinfolib_XIT001_02_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "02",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2338527,
+    "sha256": "D4FB8DF41AA3E596B3F75B2D654A51E8A4F90AF2D1B3CF22ACAD07B03263646A",
+    "records": 3736,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_02_2025": {
+    "filename": "reinfolib_XIT001_02_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "02",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2305672,
+    "sha256": "AF53612E7817CF9F6B5A5D97203F549A2A73CBF6D60E5119929A1BBED2FCA286",
+    "records": 3689,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_03_2024": {
+    "filename": "reinfolib_XIT001_03_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "03",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1872434,
+    "sha256": "8627EB69DC05C44414B198A428CF2AE1604A20A345F55007B341E3A9A659A07F",
+    "records": 2957,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_03_2025": {
+    "filename": "reinfolib_XIT001_03_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "03",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1796517,
+    "sha256": "8E09F3ACF29F31AF36810FF400B7FDE548DD0D4A702065C831A7749F0FC716F2",
+    "records": 2848,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_04_2024": {
+    "filename": "reinfolib_XIT001_04_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "04",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3655738,
+    "sha256": "EAD956C53A9F3FE9297A7E326FEC905A89B3F032C766D7224EF126C4CDA006E9",
+    "records": 5627,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_04_2025": {
+    "filename": "reinfolib_XIT001_04_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "04",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3537245,
+    "sha256": "A36EDE48BEAE30996547F6E6DB9DDD69725129783DE547F3BDAD1230F272BFCD",
+    "records": 5452,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_05_2024": {
+    "filename": "reinfolib_XIT001_05_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "05",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1744258,
+    "sha256": "9310C57F3BD67E0DFBEA069450FCECE8374882AFEB573854F2B4BB43F868DB72",
+    "records": 2790,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_05_2025": {
+    "filename": "reinfolib_XIT001_05_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "05",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1801040,
+    "sha256": "6AF904166D4B6C1493BF62632DF4759CE99F8A586073B2321429BEC44F4D1F1E",
+    "records": 2909,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_06_2024": {
+    "filename": "reinfolib_XIT001_06_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "06",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1759161,
+    "sha256": "783C423F85B9403C13E73393990D69E1291F82B145015E8B00FCC439DB91EC45",
+    "records": 2823,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_06_2025": {
+    "filename": "reinfolib_XIT001_06_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "06",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1641616,
+    "sha256": "9EBA29FF8EFDE12D44B20413E09AC8C3681FAE920AF5086BADF9456677EC75BF",
+    "records": 2613,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_07_2024": {
+    "filename": "reinfolib_XIT001_07_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "07",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2703517,
+    "sha256": "E6912D7E7767AF79B4494D65474449AA02646568CDE35AD8BC86FA3C9DF823AE",
+    "records": 4175,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_07_2025": {
+    "filename": "reinfolib_XIT001_07_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "07",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2551700,
+    "sha256": "3C60A54E89CA8861C458C49BB954E0E5FF175DC3FFCDF244669D6DB1EBC3543A",
+    "records": 3958,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_08_2024": {
+    "filename": "reinfolib_XIT001_08_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "08",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 4180748,
+    "sha256": "4DDA9C530DB6C5AC05CF90CEFC089E8DBE648F28F772B0B2188FAC9D4DD1E2E0",
+    "records": 6341,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_08_2025": {
+    "filename": "reinfolib_XIT001_08_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "08",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 4009307,
+    "sha256": "D1194257F5702FDD750F3C4EF1D35CC00D152F15A7A27992A0B8BD0F162146C0",
+    "records": 6079,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_09_2024": {
+    "filename": "reinfolib_XIT001_09_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "09",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3183416,
+    "sha256": "A3B0198F8CB969889670682D0F2A76001BCB423CF3A10D1C3EFA298DA8BA90C2",
+    "records": 4855,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_09_2025": {
+    "filename": "reinfolib_XIT001_09_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "09",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3068691,
+    "sha256": "241005FDAF9405AB3F32C066B0C9013B81929B3F233161D9BA33619DF4BB9559",
+    "records": 4698,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_10_2024": {
+    "filename": "reinfolib_XIT001_10_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "10",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2922889,
+    "sha256": "2E53E94F551493851F10DC7E1315D78184EB15009B4102CDB42F0D1C4227A6DD",
+    "records": 4381,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_10_2025": {
+    "filename": "reinfolib_XIT001_10_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "10",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2731312,
+    "sha256": "50CBF8C896F3E40D462863A72FC912795F670BCAD97A06200C6D11EE0204AF6E",
+    "records": 4086,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_11_2024": {
+    "filename": "reinfolib_XIT001_11_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "11",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 10214531,
+    "sha256": "54B6E8F240625423058A173B3CBFE0F5FE7B434CD7D441CE5B01A2B876A7D39E",
+    "records": 15292,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_11_2025": {
+    "filename": "reinfolib_XIT001_11_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "11",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 10442271,
+    "sha256": "062D30A68DAC7FEDB4DEBE79950911192DF6A6AC1BA17FF56886B4F39FB16F57",
+    "records": 15642,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_12_2024": {
+    "filename": "reinfolib_XIT001_12_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "12",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 9723816,
+    "sha256": "B93A047E7FDFF7F1058FD79454A23C4E0A041B6857EA5380C6F0FDAE922B7F0C",
+    "records": 14659,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_12_2025": {
+    "filename": "reinfolib_XIT001_12_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "12",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 9747242,
+    "sha256": "403B31865F1B334BFD084309A3EF162C92FE612B75087FEF6EDBBB2762C62BCD",
+    "records": 14686,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_13_2024": {
+    "filename": "reinfolib_XIT001_13_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "13",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 21673163,
+    "sha256": "51D994FC92A359783947DF3EC99A32CCEC1482CDAE81C983F6E11476C5F36BE7",
+    "records": 32859,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_13_2025": {
+    "filename": "reinfolib_XIT001_13_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "13",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 21667654,
+    "sha256": "04A9825D287625CEB460C2A2CC3B0841FD33B53D9EF3EE5727F0CC6AAF4274C2",
+    "records": 32843,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_14_2024": {
+    "filename": "reinfolib_XIT001_14_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "14",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 13296584,
+    "sha256": "5FCF34BB56C16E936E910EAB05D9CB23A7A4172C8F4B865693154B10F4AF8225",
+    "records": 19804,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_14_2025": {
+    "filename": "reinfolib_XIT001_14_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "14",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 13709566,
+    "sha256": "130977F75A70CD27A7B5DDB565443AC49C0809157EC378E927063D685D27CF85",
+    "records": 20420,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_15_2024": {
+    "filename": "reinfolib_XIT001_15_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "15",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3343315,
+    "sha256": "D8F6E21B276CEF287C6554843D12E1E725162EFEE1CF4CA5453682D50F6AB356",
+    "records": 5231,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_15_2025": {
+    "filename": "reinfolib_XIT001_15_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "15",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3753234,
+    "sha256": "C03415AC39706EAEA94A190685BAB475686F8CF141BFEF11BF82135874A3CB0B",
+    "records": 5851,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_16_2024": {
+    "filename": "reinfolib_XIT001_16_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "16",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1178417,
+    "sha256": "2142AF61F7DDC8126C97BCB8D44B39B81583FAC723E4B22758154858FFC9AA7B",
+    "records": 1798,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_16_2025": {
+    "filename": "reinfolib_XIT001_16_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "16",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1396887,
+    "sha256": "090002DDF362DC864C408865AE388EB9074A9201FC241BFE0989C245A7A6AB81",
+    "records": 2119,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_17_2024": {
+    "filename": "reinfolib_XIT001_17_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "17",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1745145,
+    "sha256": "D34AD7FF98CC657187E02EDDC3273CCB984DE959B279ADE30F55EC43C40CFA95",
+    "records": 2675,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_17_2025": {
+    "filename": "reinfolib_XIT001_17_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "17",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2133470,
+    "sha256": "47277DB5C6EB6B72A27FBC73CCD6A5B444BBE65F64923C4D6A13E2B281658B85",
+    "records": 3268,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_18_2024": {
+    "filename": "reinfolib_XIT001_18_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "18",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1011550,
+    "sha256": "FDF5808836ECC0B4587EA336CE0564E77895436287AAF0D12E7C395354B57E13",
+    "records": 1565,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_18_2025": {
+    "filename": "reinfolib_XIT001_18_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "18",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1151582,
+    "sha256": "FDE2C02A503CC4F89151BD96E87B341D802551231061EB2FE935D3833623C333",
+    "records": 1769,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_19_2024": {
+    "filename": "reinfolib_XIT001_19_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "19",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1173824,
+    "sha256": "B4A3E9CD9542C4895BECCD1ED414BEFAB9A544DFD7DE72050AB1B8C132FC781D",
+    "records": 1746,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_19_2025": {
+    "filename": "reinfolib_XIT001_19_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "19",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1264944,
+    "sha256": "318BEE8148E91081AE3BBAD41596B6DC8EE507CB5E566FD868151F4375D14DEC",
+    "records": 1884,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_20_2024": {
+    "filename": "reinfolib_XIT001_20_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "20",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3571178,
+    "sha256": "A84A992397C85FDB6A1DDB1AE69EA4046CE86946CA332A19D904941F89927E4E",
+    "records": 5295,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_20_2025": {
+    "filename": "reinfolib_XIT001_20_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "20",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3697905,
+    "sha256": "C1611149A792301D344C739AF9CD943B127BD402AEC1408D1EE17F310EBA8A8A",
+    "records": 5518,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_21_2024": {
+    "filename": "reinfolib_XIT001_21_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "21",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3130272,
+    "sha256": "258BE3AB5A50366F4557B1DF8B84A0B723E37080126196D8BB0263AB758CD749",
+    "records": 4825,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_21_2025": {
+    "filename": "reinfolib_XIT001_21_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "21",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3084298,
+    "sha256": "FE216277401A48F1EE44EDD1750F2195614B32E747552DFDF47EB9F7DA27747D",
+    "records": 4747,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_22_2024": {
+    "filename": "reinfolib_XIT001_22_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "22",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 5638422,
+    "sha256": "59DC3F06FE6B24220741DE822DA2E644D2ECE72D2E69A25E95F0FA6E8EA3A938",
+    "records": 8601,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_22_2025": {
+    "filename": "reinfolib_XIT001_22_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "22",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 5700046,
+    "sha256": "FDD5A345EC17EF8D11EB54D186EA2D8A68BE3C44B3C92574FD2FD1E21A478A3D",
+    "records": 8721,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_23_2024": {
+    "filename": "reinfolib_XIT001_23_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "23",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 9844155,
+    "sha256": "FD3CBF9C1ABD6B62F3827C33FA74DCCE9438D26C9ADB18E4CC371104F844449F",
+    "records": 14877,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_23_2025": {
+    "filename": "reinfolib_XIT001_23_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "23",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 9967152,
+    "sha256": "757AF21F3204B42C851B350BDA7A8703C2B9502CE881F0135168154F59E643C5",
+    "records": 15046,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_24_2024": {
+    "filename": "reinfolib_XIT001_24_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "24",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2860183,
+    "sha256": "86E86142797241A530D22B65A4E55FB2B780BAC372528FB7454EDEB5B5CE6FE2",
+    "records": 4352,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_24_2025": {
+    "filename": "reinfolib_XIT001_24_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "24",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2744930,
+    "sha256": "78468322D4883E1E864F8B6EA611E22A7C7268F7EB2105DFE37D306A0D47975C",
+    "records": 4161,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_25_2024": {
+    "filename": "reinfolib_XIT001_25_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "25",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2323243,
+    "sha256": "ED04B24448E9C8DDC914CB8804602F09DC947572CDCDF0FCD62A54B1C500C6F5",
+    "records": 3555,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_25_2025": {
+    "filename": "reinfolib_XIT001_25_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "25",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2251756,
+    "sha256": "02DCE2091F38651976BE519CCF697EBEE754735EF4D8643FABDEDB72075DB66A",
+    "records": 3432,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_26_2024": {
+    "filename": "reinfolib_XIT001_26_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "26",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 4007981,
+    "sha256": "DBC5876672C33AC42B7D18B8684C32240219C5F78E79C25B69A5CDF48FBC8B61",
+    "records": 5990,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_26_2025": {
+    "filename": "reinfolib_XIT001_26_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "26",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3976710,
+    "sha256": "059DA0790B5E48BB9C96EBA6FC953DE7175DE6D3B36C2612D9DB57EEFA005F01",
+    "records": 5941,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_27_2024": {
+    "filename": "reinfolib_XIT001_27_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "27",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 13127388,
+    "sha256": "2F3DD3DC8E2274D701515EDCB196457C43D67D630EB1412013805FE8F38F6BF5",
+    "records": 19655,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_27_2025": {
+    "filename": "reinfolib_XIT001_27_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "27",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 13481401,
+    "sha256": "D0637282AFA2EA9C067506592CC438709C58C18EADB4A95E686884B48A97B6E5",
+    "records": 20203,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_28_2024": {
+    "filename": "reinfolib_XIT001_28_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "28",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 8301662,
+    "sha256": "BC47A599C059210459BE257AE46FECE58CDE2FA92AEB18A565B05A389E7C12D4",
+    "records": 12535,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_28_2025": {
+    "filename": "reinfolib_XIT001_28_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "28",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 8351854,
+    "sha256": "3251C1D6B6C49CD652FC12E71F50F83B88E1A751C98D076F95291D2CE2242DC6",
+    "records": 12594,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_29_2024": {
+    "filename": "reinfolib_XIT001_29_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "29",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1820754,
+    "sha256": "6D9CA202870A02A31CA9A4EB396E8C83B43037C047810C79A0212047BAD73BE3",
+    "records": 2762,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_29_2025": {
+    "filename": "reinfolib_XIT001_29_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "29",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1725479,
+    "sha256": "B2DE5491C6B777B646F33D50CEA20CFFDA807C876E37A2C33FCD25E145C444CD",
+    "records": 2610,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_30_2024": {
+    "filename": "reinfolib_XIT001_30_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "30",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1345889,
+    "sha256": "3B304F742CA8096FE68AD6A79F64A54D5B7D36DCB73DAF5A23D3EE996A0D5DA1",
+    "records": 2003,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_30_2025": {
+    "filename": "reinfolib_XIT001_30_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "30",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1362627,
+    "sha256": "562C32BBE765C834F1F19A05250765633AAA8554651409E876BAB661BF7D3422",
+    "records": 2026,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_31_2024": {
+    "filename": "reinfolib_XIT001_31_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "31",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 945368,
+    "sha256": "65A11775381FC6B41190C5045483EF15AE85B7AE2B59529811BD27B0053DFCD8",
+    "records": 1463,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_31_2025": {
+    "filename": "reinfolib_XIT001_31_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "31",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 891534,
+    "sha256": "14D5330B33A432066D1E899F30D192625F72A23A5F75FD84F68A4C11360C86A9",
+    "records": 1392,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_32_2024": {
+    "filename": "reinfolib_XIT001_32_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "32",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1254719,
+    "sha256": "D6357A41215EE7AF7C1FE624673EE5B148500651D79CACD08FB6AD1CBB8BF4A4",
+    "records": 1989,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_32_2025": {
+    "filename": "reinfolib_XIT001_32_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "32",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1166122,
+    "sha256": "26EF0546C5D0981EF061F38251EA15201539CF3DB60AE0E56BA3EF408575F934",
+    "records": 1851,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_33_2024": {
+    "filename": "reinfolib_XIT001_33_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "33",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2888676,
+    "sha256": "732DFEBF901056CD4A480259DFC2712FA9960690770A4C91A93B8ABF1137A0B2",
+    "records": 4537,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_33_2025": {
+    "filename": "reinfolib_XIT001_33_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "33",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2755025,
+    "sha256": "71A58CA42B1821003FC0253FCB7B52B20F00446F54062A3B1110072DDE6B581E",
+    "records": 4314,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_34_2024": {
+    "filename": "reinfolib_XIT001_34_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "34",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3708091,
+    "sha256": "C11086D47986DF701256C0BBE15AD483D75749D3C9ECD6EBCE677B81EC513E44",
+    "records": 5689,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_34_2025": {
+    "filename": "reinfolib_XIT001_34_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "34",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3656492,
+    "sha256": "5BD5C035104F8BA3A84174AF6787F227ECD9DCEEC3B09327E9B2BE6C6299BB3E",
+    "records": 5601,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_35_2024": {
+    "filename": "reinfolib_XIT001_35_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "35",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2129772,
+    "sha256": "130F429BC68F85DD764A950A8E4021BE4C9107FE4601B890120CD3B5FD5FE2FD",
+    "records": 3281,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_35_2025": {
+    "filename": "reinfolib_XIT001_35_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "35",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1928072,
+    "sha256": "5AF84695015A8F25DED53E7EBF17B6BCDD976EEB8B4B4977D4957F71FFABA028",
+    "records": 2985,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_36_2024": {
+    "filename": "reinfolib_XIT001_36_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "36",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1004888,
+    "sha256": "FC998818AF5FDB543C02188C383D55044210B3E1F1062D9BA7459FF9476C1341",
+    "records": 1578,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_36_2025": {
+    "filename": "reinfolib_XIT001_36_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "36",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1048539,
+    "sha256": "C2416CCC012C83DA7980959682F2EFEEACDEB9B269DAFC4C232384C571BFF367",
+    "records": 1652,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_37_2024": {
+    "filename": "reinfolib_XIT001_37_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "37",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1431160,
+    "sha256": "660E8104894451AC8079E3107CF3D77A934D2C6C5E1E1EABF48C08D4AC1ECB41",
+    "records": 2166,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_37_2025": {
+    "filename": "reinfolib_XIT001_37_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "37",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1412496,
+    "sha256": "E390432D9DAD78FB85678169CF13277BEE195A902ABC7E8F2BC4E6F1ED531A64",
+    "records": 2132,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_38_2024": {
+    "filename": "reinfolib_XIT001_38_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "38",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1945555,
+    "sha256": "6CF567EB21F4BB6067BF0C94C4C39757E0075C3E96D32EBCD2FD3B9013D62010",
+    "records": 3018,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_38_2025": {
+    "filename": "reinfolib_XIT001_38_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "38",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1974296,
+    "sha256": "50EB8C60FE63A4F560A0B6221720DA05459CB8672A9B6E4643A56B5CADD08B04",
+    "records": 3062,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_39_2024": {
+    "filename": "reinfolib_XIT001_39_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "39",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1167765,
+    "sha256": "F9BD4FCAEA51EF1ECF52A6C3C6B6526C30F6CBF655C1F18CE12E3F845D773BDD",
+    "records": 1868,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_39_2025": {
+    "filename": "reinfolib_XIT001_39_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "39",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1099869,
+    "sha256": "55740E825F43FF681687DA8294DFADB94468E245435E6649A729AE9A976F4D9F",
+    "records": 1769,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_40_2024": {
+    "filename": "reinfolib_XIT001_40_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "40",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 7169115,
+    "sha256": "63F101F1F09D3A3098ABF42A6CD85689CD7249431D4D017ED2FFD107C73C9EF3",
+    "records": 10857,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_40_2025": {
+    "filename": "reinfolib_XIT001_40_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "40",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 7162125,
+    "sha256": "EA02DD94C368B990B7D7458FF608ED5EE54AD6D1048EF453DD72FCC4D3F32861",
+    "records": 10858,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_41_2024": {
+    "filename": "reinfolib_XIT001_41_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "41",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1276340,
+    "sha256": "9518C71E7286BC64FED0EF98447BF905AF771659B0FFF8B251C589DFC2EEBBBC",
+    "records": 1979,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_41_2025": {
+    "filename": "reinfolib_XIT001_41_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "41",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1219627,
+    "sha256": "F5356678510C57DAF652562A0C259FCC4EEBD602BEF80EA1EA451BAF3A6D34FE",
+    "records": 1889,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_42_2024": {
+    "filename": "reinfolib_XIT001_42_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "42",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1694252,
+    "sha256": "EF44F2D673E9F565C41B553E838CED6294EF9B4115043753D369ABFD2584E340",
+    "records": 2639,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_42_2025": {
+    "filename": "reinfolib_XIT001_42_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "42",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1559554,
+    "sha256": "AD7491A268F597CFFB3D3A63BF6E5B07E9344EE2C0E566D790E235E84ACEB04F",
+    "records": 2418,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_43_2024": {
+    "filename": "reinfolib_XIT001_43_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "43",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3137197,
+    "sha256": "907CAE1CA1847D21821972BE45E4CB300205FD6F5302B0EA19C894E69613FDF8",
+    "records": 4929,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_43_2025": {
+    "filename": "reinfolib_XIT001_43_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "43",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2813643,
+    "sha256": "9EEA1D0670256912E9BB8F125E59B74A2EEF9F5D4A7BB11229DA040464AD94E3",
+    "records": 4430,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_44_2024": {
+    "filename": "reinfolib_XIT001_44_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "44",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2004901,
+    "sha256": "6D85E019E8EB2AAC0ADE56361D4B9DBD053556DD419400F452F364954FDCBCDE",
+    "records": 3158,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_44_2025": {
+    "filename": "reinfolib_XIT001_44_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "44",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1833314,
+    "sha256": "4F8812AD08CEEEDCE215D02C12B6A9151D4D4F0C1913F032FB696C5E69321CDE",
+    "records": 2898,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_45_2024": {
+    "filename": "reinfolib_XIT001_45_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "45",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2141385,
+    "sha256": "C10DD9532C08A070784105B5E0146CBA734B3C2FD8A8254A747B0A169786921A",
+    "records": 3450,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_45_2025": {
+    "filename": "reinfolib_XIT001_45_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "45",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 2172584,
+    "sha256": "51839942B17EBED5BF395788A6C4DEB25372F52226C76E900729B1ACE71C01DC",
+    "records": 3493,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_46_2024": {
+    "filename": "reinfolib_XIT001_46_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "46",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3747383,
+    "sha256": "3373D436E036317A4247999EF3AAA37DD6F571A4C65CDC439145FAB6EDD8C778",
+    "records": 5975,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_46_2025": {
+    "filename": "reinfolib_XIT001_46_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "46",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 3778479,
+    "sha256": "9EA4B459F1E6A403406BBA5A4DCF580876B26CDD7A54E3B2540D8F655DC1CF71",
+    "records": 6055,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_47_2024": {
+    "filename": "reinfolib_XIT001_47_2024.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2024,
+      "area": "47",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1581047,
+    "sha256": "886FDEE2F7808C7D4B9176A841D0F6ADCC4E145D59B5B54012AD648460B8DA50",
+    "records": 2387,
+    "licence": "Free use with attribution; API key required."
+  },
+  "XIT001_47_2025": {
+    "filename": "reinfolib_XIT001_47_2025.json",
+    "source": "MLIT Real Estate Information Library XIT001",
+    "url": "https://www.reinfolib.mlit.go.jp/ex-api/external/XIT001",
+    "query": {
+      "year": 2025,
+      "area": "47",
+      "priceClassification": "01"
+    },
+    "access_date": "2026-12-02",
+    "bytes": 1483556,
+    "sha256": "A74F33E486870224FFBB85B42E2280F9DF0DF83A6CF5C41061CCF432BF95FDAB",
+    "records": 2241,
+    "licence": "Free use with attribution; API key required."
   }
 }

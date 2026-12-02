@@ -7,6 +7,7 @@ data/raw/ and a committed manifest records the query, access date, and SHA-256.
 Run:
     uv run python src/13_market_pull.py --scope pilot
     uv run python src/13_market_pull.py --scope full
+    uv run python src/13_market_pull.py --scope full --years 2024 2025
 """
 
 from __future__ import annotations
@@ -132,17 +133,25 @@ def pull_one(prefecture: str, year: int, manifest: dict, force: bool) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scope", choices=["pilot", "full"], default="pilot")
+    parser.add_argument(
+        "--years",
+        nargs="+",
+        type=int,
+        default=YEARS,
+        help="Years to pull; default 2018 2023. Use 2024 2025 for the forward panel.",
+    )
     parser.add_argument("--force", action="store_true", help="Re-download cached files")
     args = parser.parse_args()
 
     if not config.REINFOLIB_API_KEY:
         raise SystemExit("REINFOLIB_API_KEY is not set in .env")
 
+    years = sorted(set(args.years))
     prefectures = PILOT_PREFECTURES if args.scope == "pilot" else ALL_PREFECTURES
     manifest = load_manifest()
-    print(f"Scope: {args.scope}; prefectures: {len(prefectures)}; years: {YEARS}")
+    print(f"Scope: {args.scope}; prefectures: {len(prefectures)}; years: {years}")
     for prefecture in prefectures:
-        for year in YEARS:
+        for year in years:
             pull_one(prefecture, year, manifest, args.force)
 
     print(f"Manifest: {MANIFEST}")

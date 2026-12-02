@@ -148,6 +148,8 @@ The Phase 0 gate.
 
 **Design approved:** 2026-12-02. `phase1-design.md`; pre-registration `phase1-pre-registration.md`.
 
+**Sprint 0 complete:** forward L01/L02 2024/2026 and XIT001 2024/2025 pulled; field maps verified; H3b testable at 646 price units and 657 transaction units. See `../outputs/sprint0_forward_market_check.md`.
+
 ### 1a. Panel build
 
 - [ ] Join vacancy, dwellings, census, fiscal, accessibility, and market data.
@@ -168,7 +170,7 @@ The Phase 0 gate.
 
 ### 1c. Validation and coverage
 
-- [ ] H3b coverage gate: 398 units or no lag test.
+- [x] H3b coverage gate: 398 units or no lag test. **Passed: 646 price, 657 transactions.**
 - [ ] L02 robustness, prefecture-clustered errors, equal and matched-site weights.
 - [ ] Rank stability and approximate survey band.
 - [ ] 682 coverage appendix, 29 dropped towns, 23 special wards, 397 thin units, 2 2023-only units.

@@ -4,14 +4,15 @@ Sources:
 - N03 行政区域: municipal boundaries, 2023-01-01.
 - N02 鉄道: rail lines and stations, FY2023 (data as of 2023-12-31).
 - S12 駅別乗降客数: station passengers, FY2023.
-- L01 地価公示: official land prices, 2018 and 2023.
-- L02 都道府県地価調査: prefectural land prices, 2018 and 2023.
+- L01 地価公示: official land prices, 2018, 2023, 2024, and 2026.
+- L02 都道府県地価調査: prefectural land prices, 2018, 2023, 2024, and 2026.
 
 Files are large; this script streams them to data/raw/ and writes a manifest
 with URL, size, access date, and SHA-256. Run once per file or all at once:
 
     uv run python src/08_download_ksj.py N02 S12
     uv run python src/08_download_ksj.py L01_2018 L01_2023 L02_2018 L02_2023
+    uv run python src/08_download_ksj.py L01_2024 L01_2026 L02_2024 L02_2026
 
 Re-running skips a file whose size matches the expected size.
 """
@@ -76,6 +77,22 @@ FILES = {
         "vintage": "2023-01-01",
         "licence": "Open data since 2019; attribution required.",
     },
+    "L01_2024": {
+        "filename": "ksj_L01_2024.zip",
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L01/L01-24/L01-24_GML.zip",
+        "expected_bytes": 20_764_739,
+        "dataset": "L01 地価公示",
+        "vintage": "2024-01-01",
+        "licence": "Open data since 2019; attribution required.",
+    },
+    "L01_2026": {
+        "filename": "ksj_L01_2026.zip",
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L01/L01-26/L01-26_GML.zip",
+        "expected_bytes": 20_898_568,
+        "dataset": "L01 地価公示",
+        "vintage": "2026-01-01",
+        "licence": "Open data since 2019; attribution required.",
+    },
     "L02_2018": {
         "filename": "ksj_L02_2018.zip",
         "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L02/L02-18/L02-18_GML.zip",
@@ -90,6 +107,22 @@ FILES = {
         "expected_bytes": 17_598_886,
         "dataset": "L02 都道府県地価調査",
         "vintage": "2023-07-01",
+        "licence": "Open data since 2018; attribution required.",
+    },
+    "L02_2024": {
+        "filename": "ksj_L02_2024.zip",
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L02/L02-24/L02-24_GML.zip",
+        "expected_bytes": 17_918_896,
+        "dataset": "L02 都道府県地価調査",
+        "vintage": "2024-07-01",
+        "licence": "Open data since 2018; attribution required.",
+    },
+    "L02_2026": {
+        "filename": "ksj_L02_2026.zip",
+        "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L02/L02-26/L02-26_GML.zip",
+        "expected_bytes": 17_647_275,
+        "dataset": "L02 都道府県地価調査",
+        "vintage": "2026-07-01",
         "licence": "Open data since 2018; attribution required.",
     },
 }
@@ -159,7 +192,12 @@ def download(key: str) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("keys", nargs="+", choices=sorted(FILES), help="N03, N02, S12")
+    parser.add_argument(
+        "keys",
+        nargs="+",
+        choices=sorted(FILES),
+        help="N03, N02, S12, L01_2018/2023/2024/2026, L02_2018/2023/2024/2026",
+    )
     args = parser.parse_args()
     for key in args.keys:
         download(key)

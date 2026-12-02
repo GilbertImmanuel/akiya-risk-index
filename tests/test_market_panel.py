@@ -22,8 +22,15 @@ def test_site_key_zero_pads() -> None:
 def test_field_maps() -> None:
     assert market.field_map("L01", 2018)["code"] == "L01_021"
     assert market.field_map("L01", 2023)["code"] == "L01_022"
+    assert market.field_map("L01", 2024)["code"] == "L01_001"
+    assert market.field_map("L01", 2024)["price"] == "L01_008"
+    assert market.field_map("L01", 2024)["use"] == "L01_028"
+    assert market.field_map("L01", 2026)["code"] == "L01_001"
+    assert market.field_map("L01", 2026)["price"] == "L01_008"
     assert market.field_map("L02", 2018)["code"] == "L02_021"
     assert market.field_map("L02", 2023)["code"] == "L02_020"
+    assert market.field_map("L02", 2024)["code"] == "L02_020"
+    assert market.field_map("L02", 2026)["code"] == "L02_020"
 
 
 def test_to_number_handles_commas_and_blanks() -> None:

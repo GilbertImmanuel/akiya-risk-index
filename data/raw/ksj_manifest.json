@@ -68,5 +68,45 @@
     "bytes": 17598886,
     "sha256": "F4D2EBEB125B96AF3016154BA9072056064DA7079F0768C5432DF1A7D7F41659",
     "licence": "Open data since 2018; attribution required."
+  },
+  "L01_2024": {
+    "filename": "ksj_L01_2024.zip",
+    "dataset": "L01 地価公示",
+    "vintage": "2024-01-01",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L01/L01-24/L01-24_GML.zip",
+    "access_date": "2026-12-02",
+    "bytes": 20764739,
+    "sha256": "41B1D49D47BC65C4B2D95EA9C653BCE449DF3235CD62391987CB73BDA030D686",
+    "licence": "Open data since 2019; attribution required."
+  },
+  "L01_2026": {
+    "filename": "ksj_L01_2026.zip",
+    "dataset": "L01 地価公示",
+    "vintage": "2026-01-01",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L01/L01-26/L01-26_GML.zip",
+    "access_date": "2026-12-02",
+    "bytes": 20898568,
+    "sha256": "FAD8BBE76D25B682CCF761A492DDC2DE001E0345569E044481D62EA84233FAF8",
+    "licence": "Open data since 2019; attribution required."
+  },
+  "L02_2024": {
+    "filename": "ksj_L02_2024.zip",
+    "dataset": "L02 都道府県地価調査",
+    "vintage": "2024-07-01",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L02/L02-24/L02-24_GML.zip",
+    "access_date": "2026-12-02",
+    "bytes": 17918896,
+    "sha256": "2F24FC8F07642B1F5F6AACAAAC5234368671DED6191024D2C76A60415A873DE5",
+    "licence": "Open data since 2018; attribution required."
+  },
+  "L02_2026": {
+    "filename": "ksj_L02_2026.zip",
+    "dataset": "L02 都道府県地価調査",
+    "vintage": "2026-07-01",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/data/L02/L02-26/L02-26_GML.zip",
+    "access_date": "2026-12-02",
+    "bytes": 17647275,
+    "sha256": "224C3251E287A5B806702659BC3AE649D2E670AC305306D7367302C140390E6B",
+    "licence": "Open data since 2018; attribution required."
   }
 }

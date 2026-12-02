@@ -48,6 +48,23 @@ L01_FIELDS = {
         "site1": "L01_001",
         "site2": "L01_002",
     },
+    # The 2024 revision moved the municipal code to L01_001 and inserted
+    # previous-year fields. Use the official 2024 data dictionary; do not
+    # apply the 2023 positions to these files.
+    2024: {
+        "code": "L01_001",
+        "use": "L01_028",
+        "price": "L01_008",
+        "site1": "L01_002",
+        "site2": "L01_003",
+    },
+    2026: {
+        "code": "L01_001",
+        "use": "L01_028",
+        "price": "L01_008",
+        "site1": "L01_002",
+        "site2": "L01_003",
+    },
 }
 L02_FIELDS = {
     2018: {
@@ -58,6 +75,20 @@ L02_FIELDS = {
         "site2": "L02_002",
     },
     2023: {
+        "code": "L02_020",
+        "use": "L02_025",
+        "price": "L02_006",
+        "site1": "L02_001",
+        "site2": "L02_002",
+    },
+    2024: {
+        "code": "L02_020",
+        "use": "L02_025",
+        "price": "L02_006",
+        "site1": "L02_001",
+        "site2": "L02_002",
+    },
+    2026: {
         "code": "L02_020",
         "use": "L02_025",
         "price": "L02_006",
