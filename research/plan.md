@@ -30,12 +30,12 @@
 - Market data: 2018/2023 XIT001 transactions; L01/L02 land prices; 2,118-row panel; 62.5% strict coverage.
 - Akiya-bank aggregates: 53-month national trend and 47 prefecture rates.
 - Case studies: 8 municipalities, 2 outside the panel, all six archetypes.
+- Stage F go/no-go: conditional go, with a documented akiya-bank gap.
 - Public GitHub repository and GitHub Pages site.
 
 **Remaining**
 
-- Akiya-bank municipal participation list (blocked: AtHome maintenance, LIFULL CloudFront).
-- Go/no-go memo.
+- Akiya-bank municipal participation list (blocked: AtHome maintenance, LIFULL CloudFront; retry December 2026 and January 2027).
 - Phase 1 index, validation, and publication.
 
 ---
@@ -52,7 +52,7 @@
 - [x] Validate totals and overlap with 2018/2023.
 - [x] Write a comparability memo.
 
-**Result:** 2013 covers **812/815** city/ward units; 2008 covers **805/815**. The missing units were towns/villages in those waves. 2013 has **1** post-2013 boundary change; 2008 has **35** post-2008 changes. Vacant-count correlation with 2018 is **0.995** (2013) and **0.990** (2008). Decision: use both as **city/ward context with boundary flags**; do not build a four-wave municipal panel.
+**Result:** 2013 covers **812/815** city/ward units; 2008 covers **805/815**. The missing units were towns/villages in those waves. 2013 has **1** post-2013 boundary change; 2008 has **35** post-2008 changes. Vacant-count level correlation with 2018 is **0.995** (2013) and **0.990** (2008). Decision: use both as **city/ward context with boundary flags**; do not build a four-wave municipal panel.
 
 **Outputs:** `data/processed/vacancy_context_2008_2023.csv`, `outputs/vacancy_comparability.txt`, `src/12_vacancy_context.py`.
 
@@ -120,25 +120,27 @@ After market data, so selection uses the full risk/activation/capacity picture.
 - [x] Draft case-study notes.
 - [x] Build the public case-studies page.
 
-**Result:** **8 cases** in **7 regions**: 6 towns or villages and 2 small cities, including **2 of the 682 towns and villages outside the national survey**. All six archetypes are covered: high risk and weak capacity, market lag, composition or second homes, rapid deterioration, active response, and coverage gap. The selection memo, protocol, eight notes, and cross-case synthesis are in `research/case_studies/`. The public page is `docs/case-studies.qmd`.
+**Result:** **8 cases** in **7 regions**: 6 towns and 2 small cities, including **2 of the 682 towns and villages outside the national survey**. All six archetypes are covered: high risk and weak capacity, market lag, composition or second homes, rapid deterioration, active response, and coverage gap. The selection memo, protocol, eight notes, and cross-case synthesis are in `research/case_studies/`. The public page is `docs/case-studies.qmd`.
 
 **Outputs:** `research/case_studies/README.md`, `protocol.md`, `01_kawasaki_fukuoka.md` through `08_nakagawa_hokkaido.md`, `synthesis.md`; `src/16_case_candidates.py`; `data/processed/case_candidates.csv`; `docs/case-studies.qmd`.
 
 ---
 
-### Stage F — Go/no-go memo
+### Stage F — Go/no-go memo — **complete**
 
 The Phase 0 gate.
 
-- [x] Check join coverage across vacancy, census, and fiscal: target ≥90%. **1,036/1,059 fiscal; 97.8%.**
+- [x] Check join coverage across vacancy, census, and fiscal: target ≥90%. **1,036/1,059 fiscal; 97.8%; 2018 vacancy 1,057/1,059.**
 - [x] Check market coverage: target ≥60%, or a defensible pooling strategy. **62.5% strict; 100% any market.**
 - [x] Record the 2013/2008 comparability decision.
-- [ ] Confirm akiya-bank participation is compilable without scraping. **Aggregates yes; municipal list blocked.**
+- [x] Confirm akiya-bank participation is compilable without scraping. **Assessed: aggregates yes; municipal list blocked. Partial gate.**
 - [x] Confirm 6–8 case studies are feasible. **8 built.**
-- [ ] Revise scope if any gate fails.
-- [ ] Write `docs/phase0_go_no_go.md`.
+- [x] Revise scope if any gate fails. **No core gate failed; conditional go.**
+- [x] Write `docs/phase0_go_no_go.md`.
 
-**Output:** a written go/no-go decision.
+**Decision:** Conditional go. The akiya-bank gate is partial. Phase 1 excludes the municipal dummy until a current list gives a definitive status for at least 1,006 of 1,059 units.
+
+**Output:** `docs/phase0_go_no_go.md`.
 
 ---
 
@@ -212,7 +214,7 @@ The Phase 0 gate.
 | **M4 — Market panel** | **Complete** | 2,118 rows; 62.5% strict coverage; 100% any market data; pilot/full decision made. |
 | **M5 — Akiya-bank participation** | **Partial** | National trend and prefecture rates complete; municipal list blocked; no scraping. |
 | **M6 — Case studies** | **Complete** | 8 municipalities, 2 outside the panel, 7 regions, all six archetypes; notes and public page. |
-| **M7 — Go/no-go** | Stage F | All criteria assessed; scope confirmed or revised. |
+| **M7 — Go/no-go** | **Complete** | Conditional go; all gates assessed; akiya-bank partial; Phase 1 scope confirmed. |
 | **M8 — Index v1** | Phase 1b | Risk/activation/capacity indices; weights; uncertainty. |
 | **M9 — Validation + archetypes** | Phase 1c | Market-lag tests; akiya-bank signal; case studies; archetype tables. |
 | **M10 — Public v1** | Phase 1d | Map, report, open data/code, methodology, caveats. |

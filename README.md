@@ -4,9 +4,11 @@ A reproducible, municipal-level study of housing vacancy in Japan: where
 structural vacancy is accumulating, what distinguishes places with different
 trajectories, and whether local housing markets already reflect the risk.
 
-**Status:** Phase 0 in progress. The public municipal map, 2018/2023 market
-panel, akiya-bank national aggregates, and eight case studies are built. Next:
-akiya-bank municipal participation and the index.
+**Status:** Phase 0 is complete with a **conditional go**. The public municipal
+map, 2018/2023 market panel, akiya-bank national aggregates, and eight case
+studies are built. The akiya-bank municipal list remains blocked, so Phase 1
+excludes the municipal participation dummy. Next: the Phase 1 index and
+validation. See the [go/no-go memo](docs/phase0_go_no_go.md).
 
 ---
 

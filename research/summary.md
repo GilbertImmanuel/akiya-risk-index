@@ -1,13 +1,13 @@
 # Session Summary: What Was Verified, What Changed, and What Comes Next
 
-**Date:** 2026-12-01
+**Date:** 2026-12-02
 **Purpose:** A one-page executive summary of the research dossier. Read this after `README.md`; details are in the linked files.
 
 ---
 
 ## 1. What was verified
 
-- **2023 vacancy headline:** **9,002,000 vacant dwellings / 65,047,000 dwellings / 13.8%**, up **513,000** from 2018 (confirmed figures, not the preliminary 507,000). "Other vacant" = **3,856,000 (5.9%)**.
+- **2023 vacancy headline:** **9,002,000 vacant dwellings / 65,047,000 dwellings / 13.8%**, up **513,000** from 2018 (confirmed figures, not the preliminary 507,000). The exact table 34-2 total is **9,001,600**; 9,002,000 is the rounded headline. "Other vacant" = **3,856,000 (5.9%)**.
 - **Composition:** 4,436,000 rental vacancies, 326,000 for sale, 384,000 secondary residences, 3,856,000 "other vacant." **74% of "other vacant" is detached housing.**
 - **Dilapidated "other vacant": 895,300** (23.2% of "other vacant"), of which **715,000 are detached**. This is the national baseline for the headline risk measure.
 - **2018 → 2023:** broad "other vacant" rose **+10.6%**, but dilapidated "other vacant" fell **−11.0%** (1,006,000 → 895,300). Part of the decline is likely `廃屋` attrition — the worst structures leaving the survey — not improvement. Do not treat the measured trend as monotonic risk.
@@ -18,7 +18,8 @@
 - **Accessibility v0:** **9,007 rail facilities** in 2023 (8,399 heavy-rail stations, 608 tram-only stops). The 1,059-unit panel contains **7,479 heavy-rail stations**; **126 units (11.9%) have none**. Station density correlates **+0.701** with population density and **−0.447** with the 2023 dilapidated “other vacant” rate, but only **−0.018** with its 2018–2023 change. Treat this as a descriptive activation variable, not a causal effect.
 - **Public map v1:** six fixed-break indicators for **1,059 municipal units**, covering dilapidated and total vacancy, recent vacancy change, population change, fiscal strength, and rail access. The map is live at `https://gilbertimmanuel.github.io/akiya-risk-index/map.html`.
 - **Market panel:** **2,118 rows** for 1,059 municipal units in 2018 and 2023. **62.5%** meet the strict market-coverage definition (at least five L01 residential points in both years, at least three matched sites in 2023, and at least ten reported residential transactions in 2023). **100%** have at least one market source. Coverage is 19/20 designated cities, 19/23 special wards, 539/772 cities, and 85/244 towns/villages (34.8%). L01 matched sites: 16,451; L02: 12,643. The 2018 L01 and L02 schemas differ from 2023; the parser uses explicit field maps.
-- **Case studies:** **8 municipalities** in 7 regions, including **2 of the 682 towns and villages outside the national survey**. All six archetypes are covered. High structural risk clusters with weak fiscal capacity and thin markets. 軽井沢町 has a 70.38% total vacancy rate and a 0.77% dilapidated rate, so total vacancy cannot be the risk measure. Akiya banks are common, but conversion and capacity differ. The market-lag hypothesis is plausible but not proven because municipal transaction counts are thin.
+- **Case studies:** **8 municipalities** in 7 regions, including **2 of the 682 towns and villages outside the national survey**. All six archetypes are covered. High structural risk clusters with weak fiscal capacity and thin markets. 軽井沢町 has a 70.38% total vacancy rate and a 0.77% dilapidated rate, so total vacancy cannot be the risk measure. Akiya banks are common, but conversion and capacity differ. The market-lag hypothesis is plausible but not proven because municipal matched-site samples and transaction counts are thin.
+- **Stage F go/no-go:** **Conditional go.** Five of six gates pass. The akiya-bank gate is **partial**: AtHome returned 503 and LIFULL returned 403 on 2026-12-02, and no current municipal list was used. Phase 1 excludes the municipal akiya-bank dummy until a current list gives a definitive status for at least **1,006 of 1,059** units. Memo: `docs/phase0_go_no_go.md`.
 - **Demography:** The 2025 Census shows **122.97m people**, down **2.5%** from 2020; **57.18m households**, up **1.477m**; **91.2%** of municipal units lost population.
 - **Policy:** The 2023 Act took effect **2023-12-13** and created `管理不全空家等` (guidance → recommendation → tax exception removed). The **2026-04-01 address-change registration** is a registration rule, not a tax. There is **no national akiya tax**; the DPFP `空室税` bill is not law; Kyoto's local tax is planned for **FY2030**.
 - **Akiya banks:** **1,155 participating municipalities**, **750 currently listing**, **20,089 current listings** (chart label; the October 2026 month-end bar is **20,010**), ~29,000 cumulative transactions. National trend: **487 participants / 3,458 listings in March 2018** to **1,155 / 20,010 in October 2026**. National participation rate **65.5%**; prefecture range **12.2% (Okinawa) to 100.0% (Toyama, Oita)**. Listings are ~0.2% of the vacant stock; they are a selected signal, not a vacancy census.

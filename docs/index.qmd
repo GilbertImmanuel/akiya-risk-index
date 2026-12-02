@@ -5,9 +5,9 @@ description: "A reproducible municipal study of housing vacancy, population chan
 ---
 
 ::: {.callout-note}
-## Status: Phase 0 in progress
+## Status: Phase 0 complete, conditional go
 
-The municipal map, 2018/2023 market panel, akiya-bank national aggregates, and eight case studies are built. Municipal akiya-bank participation and the index are next.
+The municipal map, 2018/2023 market panel, akiya-bank national aggregates, eight case studies, and the go/no-go memo are built. The municipal akiya-bank list remains blocked, so Phase 1 excludes the municipal participation dummy. The index and validation are next.
 :::
 
 ## What this project is
@@ -52,13 +52,14 @@ designated cities and their wards. The clean analysis universe is **1,059
 municipal units** (792 cities + 23 special wards + 244 towns/villages).
 **682 of 926 towns/villages (73.6%) are absent**, and they hold **500,360 vacant
 dwellings (5.6% of the national total)**. The project does not pretend to rank
-all 1,741 local governments; it uses the measured universe plus 6–8 case
+all 1,741 local governments; it uses the measured universe plus eight case
 studies.
 
 ## Explore
 
 - [Municipal map](map.qmd): six indicators across 1,059 municipal units.
 - [Case studies](case-studies.qmd): eight small municipalities and what the panel cannot see.
+- [Phase 0 decision](phase0_go_no_go.md): conditional go, with the akiya-bank gap stated.
 - [Research summary](https://github.com/gilbertimmanuel/akiya-risk-index/blob/main/research/summary.md): verified facts, scope, and plan.
 - [Data sources](https://github.com/gilbertimmanuel/akiya-risk-index/blob/main/research/data-sources.md): what is free, what is covered, what is not.
 
@@ -68,7 +69,7 @@ All core data are free government statistics:
 
 - Housing and Land Survey (Statistics Bureau / e-Stat)
 - 2025 Census (Statistics Bureau / e-Stat)
-- IPSS municipal population projections
+- IPSS municipal population projections (Phase 1)
 - MLIT Real Estate Information Library (transactions and land prices)
 - MLIT / GSI boundaries and rail data
 - Local finance survey
@@ -78,8 +79,8 @@ See `DATA_LICENCES.md` in the repository for terms and attribution.
 
 ## What comes next
 
-The market panel is built but not yet on the map; the public map still shows the six vacancy, population, fiscal, and rail indicators. The eight case studies are on a separate page. The akiya-bank national trend and prefecture tables are built; the municipal list is pending.
+The market panel is built but not yet on the map; the public map still shows the six vacancy, population, fiscal, and rail indicators. The eight case studies are on a separate page. The akiya-bank national trend and prefecture tables are built; the municipal list is blocked.
 
-1. Finish akiya-bank municipal participation.
-2. Build the risk, activation, and capacity indices.
-3. Publish the report and open data.
+1. Build the risk, activation, and capacity indices.
+2. Run validation and uncertainty checks.
+3. Publish the report, map update, and open data.

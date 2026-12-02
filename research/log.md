@@ -1,7 +1,21 @@
 # Research Log
 
-**Last updated:** 2026-12-01
+**Last updated:** 2026-12-02
 **Purpose:** A chronological record of searches, sources, and what they changed. This is the audit trail for the dossier.
+
+---
+
+## 2026-12-02 — Stage F gate check and memo
+
+- **Action:** Verified every Phase 0 gate against the processed files, reran the akiya-bank check, and wrote the Stage F go/no-go memo.
+- **Join check:** vacancy 2023 1,059/1,059; vacancy 2018 1,057/1,059 (上富田町 and 川越町 missing); total dwellings 2023 1,059/1,059; total dwellings 2018 1,057/1,059; census 1,059/1,059; fiscal 1,036/1,059 (23 special wards); accessibility 1,059/1,059.
+- **Market check:** 2,118 rows; strict 662/1,059 (62.5%); any market data 1,059/1,059; towns and villages 85/244 strict (34.8%). The 2023 `market_thin` flag is 391; 397 units fail the full strict definition.
+- **Context check:** 2013 812/815; 2008 805/815; 1 and 35 boundary changes; vacancy-total level correlation 0.9951 and 0.9899; median ratios 0.942 and 0.857. Context only.
+- **Akiya-bank check:** AtHome `https://www.akiya-athome.jp/government/` still returns **503**; LIFULL `https://www.homes.co.jp/akiyabank/towns/` still returns **403** on 2026-12-02. The MLIT page `https://www.mlit.go.jp/totikensangyo/const/sosei_const_tk3_000131.html` names the two operator lists. A web search restricted to mlit.go.jp returned only those links. A capped Agent Reach search failed at DNS before it could run or bill. No current municipal list was used.
+- **Decision:** Conditional go. Five of six gates pass; the akiya-bank gate is partial. Phase 1 excludes the municipal akiya-bank dummy until a current list gives a definitive status for at least 1,006 of the 1,059 units.
+- **Review:** A fresh-context adversarial review found five P1 and fifteen P2 findings. The memo and case-study files were revised for the market-sample attribution, 2018 coverage, strict thin-cell rule, 95% guardrail, exact 682 denominators, special-ward fiscal gap, 神流町 classification, schedule, and decision record. The review is in local `memory/reviews/stage-f-goldfish.md`.
+- **Outputs:** `docs/phase0_go_no_go.md`; corrected `research/case_studies/05_aizubange_fukushima.md`, `synthesis.md`, `README.md`, `07_kanna_gunma.md`; `docs/case-studies.qmd`.
+- **Next:** explicit project-owner sign-off, then Phase 1 design.
 
 ---
 
