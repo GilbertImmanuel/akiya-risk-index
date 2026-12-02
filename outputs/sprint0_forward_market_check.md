@@ -28,7 +28,7 @@ L01 changed in 2024. The 2023 positions do not apply to 2024 or 2026.
 
 L02 did not change for the fields used here. The 2023 map applies to 2024 and 2026: code `L02_020`, use `L02_025`, price `L02_006`, site parts `L02_001` and `L02_002`.
 
-The official L01 2024 data dictionary was used for the new map. It defines `L01_001` as the municipal code, `L01_008` as the public price, `L01_028` as the use category, and `L01_003` as the sequence. The same positions hold in 2026. The maps are encoded in `src/14_market_panel.py` and covered by `tests/test_market_panel.py`.
+The official L01 2024 and 2026 data dictionaries were used for the new map. Both define `L01_001` as the municipal code, `L01_008` as the public price, `L01_028` as the use category, and `L01_003` as the sequence. The maps are encoded in `src/14_market_panel.py` and covered by `tests/test_market_panel.py`.
 
 ## Coverage
 

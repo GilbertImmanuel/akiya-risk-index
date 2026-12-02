@@ -10,7 +10,7 @@
 - **Action:** Verified the checkout and 10 tests, added the fixed seed, added L01/L02 2024 and 2026, added the XIT001 year option, pulled XIT001 2024/2025, and verified the forward field maps.
 - **Checkout:** clean at `24fccbe`; 10 tests passed before the changes.
 - **Seed:** `RANDOM_SEED = 20261202` in `src/00_config.py`.
-- **L01/L02:** downloaded 2024 and 2026 from NLFTP; manifests updated. L01 2024 and 2026 use a new schema, not the 2023 positions. The map is `code=L01_001`, `use=L01_028`, `price=L01_008`, `site1=L01_002`, `site2=L01_003`. L02 keeps the 2023 map. The official L01 2024 data dictionary was used.
+- **L01/L02:** downloaded 2024 and 2026 from NLFTP; manifests updated. L01 2024 and 2026 use a new schema, not the 2023 positions. The map is `code=L01_001`, `use=L01_028`, `price=L01_008`, `site1=L01_002`, `site2=L01_003`. L02 keeps the 2023 map. The official L01 2024 and 2026 data dictionaries were used.
 - **XIT001:** pulled 2024 and 2025 for all 47 prefectures. 2024 has 292,933 records and 198,356 usable residential records; 2025 has 292,545 and 198,897. Both cover 1,058 panel units.
 - **L01 coverage:** 2024 has 17,154 residential points in 1,048 units; 2026 has 16,807 in 1,048 units. The 2024-2026 match covers 1,048 units, and 897 have at least three matched sites.
 - **L02 coverage:** 2024 has 12,679 points and 2026 has 12,705, each covering 1,058 units.
