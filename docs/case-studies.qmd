@@ -221,11 +221,11 @@ The case is a counterweight to the idea that high capacity means low risk. The m
 ::: {.case-main}
 ## 神流町, Gunma {#kanna}
 
-<p class="case-standfirst">A village outside the national survey, with a 21% population decline and a two-listing bank.</p>
+<p class="case-standfirst">A town outside the national survey, with a 21% population decline and a two-listing bank.</p>
 
-神流町 is one of the **682 towns and villages outside the 2023 national survey**. There is no comparable dilapidated rate. The population is 1,298, down 21.1% since 2020, and fiscal strength is 0.14. The village's depopulation plan projects a population of 534 by 2045.
+神流町 is one of the **682 towns and villages outside the 2023 national survey**. There is no comparable dilapidated rate. The population is 1,298, down 21.1% since 2020, and fiscal strength is 0.14. The town's depopulation plan projects a population of 534 by 2045.
 
-The village runs a small akiya bank with two listed properties. The bank and the depopulation plan are real local institutions, but they are small and the fiscal base is very weak. A current municipal vacant-house plan was not located in this pass.
+The town runs a small akiya bank with two listed properties. The bank and the depopulation plan are real local institutions, but they are small and the fiscal base is very weak. A current municipal vacant-house plan was not located in this pass.
 
 The case is a coverage-extension note, not a measured risk estimate. It shows that the 682 missing places are not uniformly without local policy; they are outside the national survey, and their local data are uneven.
 
@@ -279,7 +279,7 @@ The case shows that plan existence is not capacity. A small municipality can hav
 
 **High risk is not one condition.** 川崎町, 新上五島町, and 室戸市 share a high dilapidated rate, weak fiscal capacity, and a thin market. 軽井沢町 has a 70% total vacancy rate and a 0.77% structural risk rate. Total vacancy alone would misrank it.
 
-**The market is thinnest where the risk is highest.** The high-risk cases have 7 to 30 reported transactions. A price change built on a handful of sales is a hint, not a finding. 会津坂下町's +12.4% change on 7 transactions is the clearest example.
+**The market is thinnest where the risk is highest.** The high-risk cases have 7 to 30 reported transactions. A price change built on a handful of matched sites or sales is a hint, not a finding. 会津坂下町's +12.4% change rests on 2 matched sites, with 7 transactions. It is the clearest example.
 
 **Akiya banks are common; conversion and capacity are not.** Seven of the eight cases have a bank or use a prefectural bank. The difference is how many owners consent, how many listings convert, and whether the municipality has staff and budget to follow up.
 

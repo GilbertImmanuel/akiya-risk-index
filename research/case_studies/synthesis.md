@@ -28,11 +28,11 @@ The three highest-risk cases, 川崎町, 新上五島町, and 室戸市, share a
 
 ### 2. The market is thinnest where the risk is highest
 
-The high-risk cases have 7 to 30 reported transactions in 2023. 川崎町 has 13, 室戸市 7, 会津坂下町 7, and 新上五島町 30. A municipal median land-price change based on those counts is noisy. The negative changes in 川崎町, 室戸市, and 新上五島町 are consistent with weak demand, but they are not precise estimates.
+The high-risk cases have 7 to 30 reported transactions in 2023. 川崎町 has 13, 室戸市 7, 会津坂下町 7, and 新上五島町 30. A municipal median land-price change is built from matched L01 sites, not from those transaction counts. The matched-site samples are also small: 2 sites in 川崎町, 3 in 新上五島町, 2 in 室戸市, and 2 in 会津坂下町. The negative changes in 川崎町, 室戸市, and 新上五島町 are consistent with weak demand, but they are not precise estimates.
 
-会津坂下町 is the clearest apparent lag: a +12.37% matched price change on 7 transactions. The number is too thin to support a confident claim. 山陽小野田市 has a positive +2.43% change on 72 transactions, a more credible but still modest signal.
+会津坂下町 is the clearest apparent lag: a +12.37% matched-site change on 2 matched sites, alongside 7 reported transactions. Both samples are too thin to support a confident claim. 山陽小野田市 has a positive +2.43% change on 4 matched sites and 72 transactions, a more credible but still modest signal.
 
-**Implication:** flag thin market cells. Do not let a handful of transactions drive an activation or market-lag score. A price change on fewer than about 10 transactions should be read as a hint, not a finding.
+**Implication:** flag thin market cells. Do not let a handful of matched sites or transactions drive an activation or market-lag score. A price change built from fewer than 3 matched sites, or from a market with fewer than 10 transactions, should be read as a hint, not a finding.
 
 ### 3. Akiya banks are common; conversion and capacity are not
 
@@ -71,7 +71,7 @@ The 682 missing towns and villages are not uniformly without data or policy. The
 The cases do not give a clean, well-powered test of H3, the market-lag hypothesis.
 
 - **川崎町, 新上五島町, 室戸市:** prices fell or were too thin to read. The market is not clearly ignoring risk.
-- **会津坂下町:** a positive price change on 7 transactions is suggestive but too thin.
+- **会津坂下町:** a +12.37% matched-site change on 2 sites, with 7 transactions, is suggestive but too thin.
 - **山陽小野田市:** a positive change on 72 transactions and a functioning market. No clear lag.
 - **軽井沢町:** an active market with high total vacancy. The composition explains it; this is not a lag case.
 

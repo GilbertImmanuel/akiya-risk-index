@@ -37,18 +37,18 @@ Each case answers four questions:
 
 ## Selected cases
 
-| # | Municipality | Prefecture | Level | Pop. 2025 | Pop. change | Dilapidated rate 2023 | Dilapidated change | Total vacancy | Fiscal strength | Station density | L01 price change | Transactions 2023 | Archetype | In 1,059 panel |
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
-| 1 | 川崎町 | Fukuoka | Town | 13,470 | -11.2% | 12.25% | +8.48 pp | 31.05% | 0.30 | 5.53 | -3.60% | 13 | A, D, E | Yes |
-| 2 | 新上五島町 | Nagasaki | Town | 15,524 | -11.3% | 11.89% | +5.23 pp | 31.63% | 0.22 | 0.00 | -11.18% | 30 | A, D | Yes |
-| 3 | 室戸市 | Kochi | City | 9,650 | -17.8% | 9.11% | -3.21 pp | 32.14% | 0.22 | 0.00 | -7.74% | 7 | A | Yes |
-| 4 | 軽井沢町 | Nagano | Town | 18,465 | -3.8% | 0.77% | -0.58 pp | 70.38% | 1.50 | 1.92 | n/a | 291 | C | Yes |
-| 5 | 会津坂下町 | Fukushima | Town | 13,578 | -9.9% | 4.05% | +1.99 pp | 14.08% | 0.37 | 4.37 | +12.37% | 7 | B, E | Yes |
-| 6 | 山陽小野田市 | Yamaguchi | City | 56,571 | -6.2% | 3.62% | +1.61 pp | 16.67% | 0.56 | 8.27 | +2.43% | 72 | B, E | Yes |
-| 7 | 神流町 | Gunma | Village | 1,298 | -21.1% | n/a | n/a | n/a | 0.14 | n/a | n/a | n/a | F | No |
-| 8 | 中川町 | Hokkaido | Town | 1,230 | -19.5% | n/a | n/a | n/a | 0.11 | n/a | n/a | n/a | F | No |
+| # | Municipality | Prefecture | Level | Pop. 2025 | Pop. change | Dilapidated rate 2023 | Dilapidated change | Total vacancy | Fiscal strength | Station density | L01 price change | L01 matched sites 2023 | Transactions 2023 | Archetype | In 1,059 panel |
+|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
+| 1 | 川崎町 | Fukuoka | Town | 13,470 | -11.2% | 12.25% | +8.48 pp | 31.05% | 0.30 | 5.53 | -3.60% | 2 | 13 | A, D, E | Yes |
+| 2 | 新上五島町 | Nagasaki | Town | 15,524 | -11.3% | 11.89% | +5.23 pp | 31.63% | 0.22 | 0.00 | -11.18% | 3 | 30 | A, D | Yes |
+| 3 | 室戸市 | Kochi | City | 9,650 | -17.8% | 9.11% | -3.21 pp | 32.14% | 0.22 | 0.00 | -7.74% | 2 | 7 | A | Yes |
+| 4 | 軽井沢町 | Nagano | Town | 18,465 | -3.8% | 0.77% | -0.58 pp | 70.38% | 1.50 | 1.92 | n/a | n/a | 291 | C | Yes |
+| 5 | 会津坂下町 | Fukushima | Town | 13,578 | -9.9% | 4.05% | +1.99 pp | 14.08% | 0.37 | 4.37 | +12.37% | 2 | 7 | B, E | Yes |
+| 6 | 山陽小野田市 | Yamaguchi | City | 56,571 | -6.2% | 3.62% | +1.61 pp | 16.67% | 0.56 | 8.27 | +2.43% | 4 | 72 | B, E | Yes |
+| 7 | 神流町 | Gunma | Town | 1,298 | -21.1% | n/a | n/a | n/a | 0.14 | n/a | n/a | n/a | n/a | F | No |
+| 8 | 中川町 | Hokkaido | Town | 1,230 | -19.5% | n/a | n/a | n/a | 0.11 | n/a | n/a | n/a | n/a | F | No |
 
-Sources: `data/processed/case_candidates.csv`; 2023 Housing and Land Survey; 2025 Census; FY2022 fiscal strength; KSJ N02 and S12; L01 2018 and 2023. `n/a` means the national source does not cover the municipality or the cell is too thin to report.
+Sources: `data/processed/case_candidates.csv`; 2023 Housing and Land Survey; 2025 Census; FY2022 fiscal strength; KSJ N02 and S12; L01 2018 and 2023. `n/a` means the national source does not cover the municipality or the cell is too thin to report. The L01 price change is the median matched-site change. The matched-site count is the sample behind that column. The transaction count is a separate liquidity signal.
 
 ## Why these eight
 
@@ -56,14 +56,14 @@ Sources: `data/processed/case_candidates.csv`; 2023 Housing and Land Survey; 202
 - **新上五島町** is a remote island town with a high rate, a strong increase, weak fiscal capacity, and a recent vacant-house plan with a detailed local survey. It is the clearest high-risk, weak-capacity case.
 - **室戸市** has a high rate but a falling dilapidated rate, no heavy-rail station, and an active akiya bank. It tests improvement versus attrition.
 - **軽井沢町** has very high total vacancy but a very low dilapidated rate. Most vacancy is second homes. It is the composition trap and a counterexample to ranking on total vacancy.
-- **会津坂下町** has moderate structural risk, a functioning akiya bank, and a large positive land-price change on very few transactions. It is the clearest thin-market lag case.
+- **会津坂下町** has moderate structural risk, a functioning akiya bank, and a large positive matched-site land-price change on 2 sites and 7 transactions. It is the clearest thin-market lag case.
 - **山陽小野田市** is a small city with a current vacant-house plan, a local platform, a bank, and a rising price signal. It tests whether administrative capacity changes the trajectory.
 - **神流町** is outside the national survey, has lost more than a fifth of its population since 2020, has very low fiscal strength, and runs an akiya bank. It is a coverage-gap case with local data.
 - **中川町** is outside the national survey, has a current vacant-house plan, uses the Hokkaido bank, and has very low fiscal strength. It tests whether a plan exists without a municipal bank.
 
 ## Coverage
 
-- **8 cases**: 6 towns or villages and 2 small cities.
+- **8 cases**: 6 towns and 2 small cities.
 - **2 coverage-gap cases**: 神流町 and 中川町, both outside the 1,059 panel.
 - **7 regions**: Kyushu, Shikoku, Chubu, Tohoku, Chugoku, Kanto, Hokkaido.
 - **Archetypes**: A, B, C, D, E, F all covered.
