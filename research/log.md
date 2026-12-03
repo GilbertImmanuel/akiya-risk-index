@@ -5,6 +5,18 @@
 
 ---
 
+## 2026-12-03 — Phase 1 Build Sprint 2
+
+- **Action:** Built the Phase 1 index, the 3 risk by 4 outcome partition table for both windows, and the offline pipeline entry point.
+- **Index:** `index_v1.csv` has 1,059 rows and 37 columns. No composite score. Risk tiers: 106 high, 306 middle, 647 low. High risk level-only 67; trend-inclusive 106. H3a sample 663. H3b price and transaction sample 659 each.
+- **Price tiers:** 2018-2023: 311 falling, 114 flat, 232 rising, 402 not measured. 2024-2026: 119 falling, 216 flat, 324 rising, 400 not measured.
+- **Partition:** `market_partition.csv` has 24 rows, two windows, three risk tiers, four outcome tiers, and zero-count cells. Each window sums to 1,059.
+- **Pipeline:** `run_phase1.py --offline` runs the index step from the committed `panel_v1.csv`. `--rebuild-data` rebuilds the forward market panel and `panel_v1.csv` before the index.
+- **Tests:** 15 pass, including `test_index.py` and `test_phase1_pipeline.py`.
+- **Next:** Sprint 3, H3a and H3b validation.
+
+---
+
 ## 2026-12-03 — Phase 1 Build Sprint 1
 
 - **Action:** Built the forward market panel and the 1,059-unit Phase 1 analysis panel.

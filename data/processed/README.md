@@ -67,6 +67,8 @@ uv run python src/13_market_pull.py --scope full --years 2024 2025
 uv run python src/14_market_panel.py --scope full
 uv run python src/14_market_panel.py --forward
 uv run python src/17_phase1_panel.py
+uv run python src/05_index.py
+uv run python src/run_phase1.py --offline
 uv run pytest
 ```
 
@@ -81,6 +83,20 @@ Forward raw data for H3b are downloaded but are not yet in `market_panel.csv`. L
 `panel_v1.csv` is the 1,059-unit analysis panel. It joins the 2018/2023 base panel, the forward market panel, the 2025 Census, FY2022 fiscal strength, and accessibility. It has 1,046 reportable risk values, 13 insufficient-evidence units, 1,040 persistence values, 34 persistent high-risk units, 662 strict 2023 market units, 397 thin units, and a 659-unit H3b sample for both outcomes.
 
 The full column list, sources, and missing rules are in `../docs/data_dictionary.md`. QA is in `../outputs/panel_v1_qa.md`.
+
+## Index and partition
+
+`index_v1.csv` is the 1,059-row analysis index. It has no composite score. It carries the risk tier, the high-risk flags, the two price-change tiers, the analysis samples, and descriptive context.
+
+- Risk tiers: 106 high, 306 middle, 647 low.
+- High risk, level only: 67.
+- High risk, trend inclusive: 106.
+- H3a sample: 663.
+- H3b price and transaction sample: 659 each.
+- 2018-2023 price tiers: 311 falling, 114 flat, 232 rising, 402 not measured.
+- 2024-2026 price tiers: 119 falling, 216 flat, 324 rising, 400 not measured.
+
+`../outputs/market_partition.csv` is the long 3 risk by 4 outcome table for both windows. It has 24 rows and includes zero-count cells. Each window sums to 1,059 units.
 
 ### Attribution
 

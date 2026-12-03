@@ -161,12 +161,12 @@ The Phase 0 gate.
 
 ### 1b. Index and market tests
 
-- [ ] Headline risk: 2023 dilapidated “other vacant” rate, minimum 20 dwellings.
+- [x] Headline risk: 2023 dilapidated “other vacant” rate, minimum 20 dwellings.
 - [ ] H3a: 2018 risk to 2018–2023 L01 change, n = 663.
 - [ ] H3b: 2023 risk to 2024–2026 L01 change and 2024–2025 transaction change.
-- [ ] Descriptive activation, fiscal strength, and demographic context.
-- [ ] 3 risk by 4 outcome partition table, not a policy typology.
-- [ ] Output `index_v1.csv`, `outputs/validation_report.md`, `outputs/market_partition.csv`.
+- [x] Descriptive activation, fiscal strength, and demographic context.
+- [x] 3 risk by 4 outcome partition table, not a policy typology.
+- [x] Output `index_v1.csv` and `outputs/market_partition.csv`; validation report in Sprint 3.
 
 ### 1c. Validation and coverage
 

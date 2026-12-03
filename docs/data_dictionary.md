@@ -147,6 +147,75 @@ Source: KSJ N02 rail data and S12 station passengers, FY2023.
 | `passengers_per_capita` | float, nullable | Annual station passengers divided by population. Missing where passenger data are insufficient. |
 | `passenger_data_share` | float | Share of station passenger records available. |
 
+## `data/processed/index_v1.csv`
+
+One row per municipal analysis unit. 1,059 rows. Key: `region_code`. The index has no composite score.
+
+### Identity, risk, and tiers
+
+| Column | Type | Definition |
+|---|---|---|
+| `region_code` | string | Five-digit municipal code. |
+| `region_name_2023` | string | Municipal name. |
+| `level` | string | `city`, `designated_city`, `special_ward`, or `town_village`. |
+| `prefecture_code` | string | Two-digit prefecture code. |
+| `prefecture_name` | string | Prefecture name. |
+| `risk_count_2023` | integer | Dilapidated other-vacant dwellings in 2023. |
+| `risk_rate_2023` | percent, nullable | 2023 dilapidated other-vacant rate. Null below 20 dwellings. |
+| `risk_flag_2023` | boolean | True when the 2023 rate is reportable. 1,046 units. |
+| `insufficient_risk` | boolean | True when the 2023 rate is suppressed. 13 units. |
+| `risk_count_2018` | integer, nullable | Dilapidated other-vacant dwellings in 2018. |
+| `risk_persistence_rate_2018` | percent, nullable | 2018 rate when both counts are at least 20. 1,040 units. |
+| `persistent_high_risk` | boolean | Both 2018 and 2023 rates at least 5%, with at least 20 dwellings in both years. 34 units. |
+| `dilapidated_other_rate_change_2018_2023` | percentage points, nullable | 2023 rate minus 2018 rate. |
+| `high_risk_level_2023` | boolean | 2023 rate at least 5%. 67 units. |
+| `high_risk_trend_2023` | boolean | 2023 rate at least 5%, or rate at least 3% and 2018-2023 change at least +1 pp. 106 units. |
+| `risk_tier` | string | `high` for trend-inclusive high risk, `mid` for a rate of 2% to below 5% that is not high, `low` otherwise. 106 high, 306 middle, 647 low. |
+
+### Market and price tiers
+
+| Column | Type | Definition |
+|---|---|---|
+| `market_strict_2023` | boolean | Strict 2023 market unit. 662 units. |
+| `market_thin_2023` | boolean | Fails the strict 2023 definition. 397 units. |
+| `l01_matched_change_5y_pct_2023` | percent, nullable | 2018-2023 L01 matched change. |
+| `l02_matched_change_5y_pct_2023` | percent, nullable | 2018-2023 L02 matched change. |
+| `market_strict_forward` | boolean | Forward strict market unit. 665 units. |
+| `forward_market_flag` | boolean | H3b price sample. 659 units. |
+| `forward_transaction_flag` | boolean | H3b transaction sample. 659 units. |
+| `l01_matched_change_2024_2026` | percent, nullable | 2024-2026 L01 matched change. |
+| `transaction_change_2024_2025` | percent, nullable | 2024-2025 transaction change. |
+| `price_tier_2018_2023` | string | `falling` below -1%, `flat` from -1% to +1%, `rising` above +1%, or `not_measured`. |
+| `price_tier_2024_2026` | string | Same cuts for the forward window. |
+
+### Samples and context
+
+| Column | Type | Definition |
+|---|---|---|
+| `h3a_sample` | boolean | 2018 L01 points at least 5, 2018 transactions at least 10, 2018 dilapidated count at least 20. 663 units. |
+| `pop_2020` | integer | Population in 2020. |
+| `pop_2025` | integer | Population in 2025. |
+| `pop_change_rate_5y` | percent | Population change, 2020 to 2025. |
+| `household_change_rate_5y` | percent | Household change, 2020 to 2025. |
+| `fiscal_strength_index` | ratio, nullable | FY2022 fiscal strength. 1,036 units. |
+| `fiscal_flag` | boolean | True when fiscal strength is available. |
+| `station_density_per_100km2` | float | Stations per 100 square kilometres. |
+| `passengers_per_capita` | float, nullable | Annual station passengers divided by population. |
+| `passenger_data_share` | float | Share of station passenger records available. |
+
+## `outputs/market_partition.csv`
+
+Long 3 risk by 4 outcome table. 24 rows: two windows, three risk tiers, four outcome tiers.
+
+| Column | Type | Definition |
+|---|---|---|
+| `window` | string | `2018_2023` or `2024_2026`. |
+| `risk_tier` | string | `high`, `mid`, or `low`. |
+| `outcome_tier` | string | `falling`, `flat`, `rising`, or `not_measured`. |
+| `count` | integer | Units in the cell. Includes zero-count cells. |
+
+Each window sums to 1,059 units.
+
 ## `data/processed/market_panel_forward.csv`
 
 One row per municipal unit and year. 3,177 rows. Key: `region_code` and `year`.
