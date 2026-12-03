@@ -66,6 +66,34 @@ BASE_COLUMNS = [
     "has_2018",
 ]
 
+COUNT_COLUMNS = [
+    "vacant_total_2023",
+    "vacant_other_2023",
+    "vacant_other_dilapidated_2023",
+    "total_dwellings_2023",
+    "vacant_total_2018",
+    "vacant_other_2018",
+    "vacant_other_dilapidated_2018",
+    "total_dwellings_2018",
+    "risk_count_2023",
+    "risk_count_2018",
+    "l01_price_points_2018",
+    "l01_price_points_2023",
+    "l01_matched_sites_2023",
+    "transaction_count_2018",
+    "transaction_count_2023",
+    "l01_price_points_2024",
+    "l01_price_points_2026",
+    "l01_matched_sites_2026",
+    "transaction_count_2024",
+    "transaction_count_2025",
+    "pop_2020",
+    "pop_2025",
+    "households_2020",
+    "households_2025",
+    "station_count",
+]
+
 OUTPUT_COLUMNS = [
     "region_code",
     "region_name_2023",
@@ -309,6 +337,9 @@ def build_panel() -> pd.DataFrame:
     )
 
     panel["fiscal_flag"] = panel["fiscal_strength_index"].notna()
+
+    for column in COUNT_COLUMNS:
+        panel[column] = panel[column].astype("Int64")
 
     if len(panel) != 1059 or panel["region_code"].duplicated().any():
         raise ValueError("Panel must have 1,059 unique region codes")
