@@ -131,6 +131,21 @@ a:hover {
   margin: 0;
 }
 
+.coverage-banner {
+  max-width: 1500px;
+  margin: 0 auto 0.9rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.coverage-banner strong {
+  font-weight: 600;
+}
+
 .atlas-controls {
   display: flex;
   flex-wrap: wrap;
@@ -281,6 +296,22 @@ a:hover {
   height: 12px;
   flex: none;
   border: 1px solid rgba(23, 35, 45, 0.18);
+}
+
+.legend-hatch[data-hatch="thin"] {
+  background-color: #E8EDF0;
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent 0 3px,
+    #6F7C84 3px 4px
+  );
+}
+
+.legend-hatch[data-hatch="insufficient"] {
+  background-color: #F2E6E2;
+  background-image:
+    repeating-linear-gradient(45deg, transparent 0 3px, #8C2F25 3px 4px),
+    repeating-linear-gradient(-45deg, transparent 0 3px, #8C2F25 3px 4px);
 }
 
 .summary {
@@ -534,6 +565,12 @@ a:hover {
   margin: 0;
   text-align: right;
   font-variant-numeric: tabular-nums;
+}
+
+.popup-status {
+  margin-top: 0.55rem !important;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--rule);
 }
 
 .popup-source {

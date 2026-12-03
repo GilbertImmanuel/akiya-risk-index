@@ -5,6 +5,20 @@
 
 ---
 
+## 2026-12-03 — Phase 1 Build Sprint 4
+
+- **Action:** Built the coverage appendix, the map data export, the market-change mode, two hatch patterns, and the payload check.
+- **Coverage:** 682 municipalities outside the survey, 29 dropped towns, 23 special wards, 397 thin market units, 13 insufficient-risk units, 2 2023-only units. No imputation.
+- **Map data:** 1,059 GeoJSON features, 1,059 panel records, 1,059 index rows with 17 fields. The index is a header array plus row arrays.
+- **Map modes:** six existing indicators plus official land price change, 2018-2023. Risk mode has 6 classes and 13 insufficient-evidence hatches. Market mode has 657 measured units, 397 thin-market hatches, and 5 strict low-count insufficient-evidence hatches.
+- **Payload:** 1,773,172 bytes raw and 336,779 bytes gzip across four files. Budget 1,800,000 raw and 350,000 gzip.
+- **Map copy:** coverage banner, analyst display breaks, fiscal-strength language, official land price label, index download link.
+- **Tests:** 20 pass, including `test_map_export.py` and the offline pipeline. Lighthouse accessibility, best practices, and SEO are 100. No console errors across seven modes.
+- **Reviews:** Unslop on the coverage appendix; Lighthouse 100 for accessibility, best practices, and SEO; Goldfish review found one P0 (untracked `index.json`), one rounding defect, and five polish items. All were fixed. The Pages workflow now runs `run_phase1.py --offline` before rendering.
+- **Next:** Sprint 5, report and open data.
+
+---
+
 ## 2026-12-03 — Phase 1 Build Sprint 3
 
 - **Action:** Ran the frozen H3a and H3b models, wrote the validation report and hypothesis table, and added validation tests.

@@ -173,13 +173,13 @@ The Phase 0 gate.
 - [x] H3b coverage gate: 398 units or no lag test. **Passed: 659 units for both outcomes.**
 - [x] L02 robustness, prefecture-clustered errors, equal and matched-site weights.
 - [ ] Rank stability and approximate survey band.
-- [ ] 682 coverage appendix, 29 dropped towns, 23 special wards, 397 thin units, 2 2023-only units.
-- [x] Output validation report; coverage appendix in Sprint 4.
+- [x] 682 coverage appendix, 29 dropped towns, 23 special wards, 397 thin units, 2 2023-only units.
+- [x] Output validation report and coverage appendix.
 
 ### 1d. Publication v1
 
-- [ ] Map v2 with one new market-change mode and two hatch patterns.
-- [ ] Columnar `index.json`; hard data payload check.
+- [x] Map v2 with one new market-change mode and two hatch patterns.
+- [x] Compact `index.json`; hard data payload check.
 - [ ] Scatter plots: H3a 2018 risk vs 2018–2023 change; H3b 2023 risk vs 2024–2026 change.
 - [ ] Tables: risk distribution, market partition, coverage, case-study summary.
 - [ ] Report: 10–15 pages plus methodology and caveats.

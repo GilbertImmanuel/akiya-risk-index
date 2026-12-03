@@ -24,11 +24,13 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      # If future .qmd files use Python chunks, add:
-      # - uses: actions/setup-python@v5
-      #   with: { python-version: "3.12" }
-      # - uses: astral-sh/setup-uv@v5
-      # - run: uv sync
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Rebuild committed map data
+        run: |
+          uv sync
+          uv run python src/run_phase1.py --offline
 
       - name: Render site
         run: quarto render docs

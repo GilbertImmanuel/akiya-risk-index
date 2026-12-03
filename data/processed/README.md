@@ -106,6 +106,17 @@ The full column list, sources, and missing rules are in `../docs/data_dictionary
 
 The primary quantity is the top-versus-bottom risk quintile difference. The report also shows the continuous model coefficient. H3a and H3b price point in the reflected direction. The H3b transaction test is inconclusive, so the overall lag question is inconclusive.
 
+## Map data
+
+`src/07_export_map.py` writes four browser files in `../docs/data/`:
+
+- `municipalities.geojson`: class-only geometry.
+- `panel.json`: six indicator values for 1,059 units.
+- `index.json`: 17-field array for risk and market fields.
+- `meta.json`: modes, classes, hatches, and coverage.
+
+The four files total 1,773,172 bytes raw and 336,779 bytes gzip. The hard limits are 1,800,000 and 350,000. The export fails if the payload exceeds either limit.
+
 ### Attribution
 
 Source: MLIT Real Estate Information Library; MLIT National Land Numerical Information L01 and L02; Statistics Bureau of Japan for total dwellings.

@@ -1,15 +1,16 @@
 """Export the public map data for the Quarto site.
 
 Inputs:
-- data/processed/panel_with_accessibility_2023.csv
-- data/interim/census_2025.csv (population change)
-- data/interim/fiscal_2022.csv (fiscal strength)
-- data/interim/municipal_boundaries.gpkg
+- data/processed/panel_v1.csv
+- data/processed/index_v1.csv
+- docs/data/municipalities.geojson (committed geometry)
+- docs/data/panel.json (committed coordinates and map records)
 
 Outputs:
-- docs/data/municipalities.geojson
-- docs/data/panel.json
-- docs/data/meta.json
+- docs/data/municipalities.geojson (class fields updated)
+- docs/data/panel.json (six existing indicators)
+- docs/data/index.json (compact 17-field array)
+- docs/data/meta.json (modes, classes, hatches, coverage)
 
 Run:
     uv run python src/07_export_map.py
@@ -24,22 +25,22 @@ import sys
 from datetime import date
 from pathlib import Path
 
-import geopandas as gpd
 import numpy as np
 import pandas as pd
-import shapely
-from shapely.geometry import mapping
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 config = importlib.import_module("00_config")
 
-PANEL = config.DATA_PROCESSED / "panel_with_accessibility_2023.csv"
-CENSUS = config.DATA_INTERIM / "census_2025.csv"
-FISCAL = config.DATA_INTERIM / "fiscal_2022.csv"
-BOUNDARIES = config.DATA_INTERIM / "municipal_boundaries.gpkg"
-OUT_GEOJSON = config.DOCS_DATA / "municipalities.geojson"
+PANEL = config.DATA_PROCESSED / "panel_v1.csv"
+INDEX = config.DATA_PROCESSED / "index_v1.csv"
+GEOJSON = config.DOCS_DATA / "municipalities.geojson"
+OUT_GEOJSON = GEOJSON
 OUT_PANEL = config.DOCS_DATA / "panel.json"
+OUT_INDEX = config.DOCS_DATA / "index.json"
 OUT_META = config.DOCS_DATA / "meta.json"
+
+RAW_BUDGET = 1_800_000
+GZIP_BUDGET = 350_000
 
 LEVEL_LABELS = {
     "city": "City",
@@ -51,20 +52,20 @@ LEVEL_LABELS = {
 METRICS = [
     {
         "key": "dilapidated",
-        "field": "dilapidated_other_rate_2023",
+        "field": "risk_rate_2023",
         "class_field": "class_dilapidated",
         "label": "Dilapidated other-vacancy rate",
         "short_label": "Dilapidated vacancy",
-        "definition": "Dwellings classified as dilapidated “other vacant” as a share of all dwellings in 2023.",
+        "definition": "Dwellings classified as dilapidated other vacant as a share of all dwellings in 2023. Rates are shown only when the unit has at least 20 dilapidated other-vacant dwellings.",
         "unit": "%",
         "format": "percent",
-        "breaks": [1, 2, 3, 5],
-        "labels": ["<1%", "1–2%", "2–3%", "3–5%", "≥5%"],
-        "colors": ["#F2E6E2", "#E3B9B0", "#D18778", "#B95645", "#8C2F25"],
+        "breaks": [1, 2, 3, 5, 7],
+        "labels": ["<1%", "1-2%", "2-3%", "3-5%", "5-7%", "≥7%"],
+        "colors": ["#F2E6E2", "#E3B9B0", "#D18778", "#B95645", "#8C2F25", "#651C16"],
         "no_data": "#B9C2C8",
         "direction": "higher_worse",
         "source": "2023 Housing and Land Survey, tables 34-2 and 1-2-1",
-        "note": "",
+        "note": "13 units have fewer than 20 dilapidated dwellings and are hatched as insufficient evidence.",
     },
     {
         "key": "vacancy",
@@ -76,7 +77,7 @@ METRICS = [
         "unit": "%",
         "format": "percent",
         "breaks": [10, 15, 20, 25],
-        "labels": ["<10%", "10–15%", "15–20%", "20–25%", "≥25%"],
+        "labels": ["<10%", "10-15%", "15-20%", "20-25%", "≥25%"],
         "colors": ["#F2E6E2", "#E8C4BB", "#D89484", "#BE5F4D", "#8C2F25"],
         "no_data": "#B9C2C8",
         "direction": "higher_worse",
@@ -89,7 +90,7 @@ METRICS = [
         "class_field": "class_dilapidated_change",
         "label": "Change in dilapidated other-vacancy rate",
         "short_label": "Dilapidated change",
-        "definition": "Change in the dilapidated “other vacant” share of dwellings between 2018 and 2023, in percentage points.",
+        "definition": "Change in the dilapidated other-vacant share of dwellings between 2018 and 2023, in percentage points.",
         "unit": "pp",
         "format": "pp",
         "breaks": [-2, -1, 0, 1],
@@ -104,7 +105,7 @@ METRICS = [
         "key": "population_change",
         "field": "pop_change_rate_5y",
         "class_field": "class_population_change",
-        "label": "Population change, 2020–2025",
+        "label": "Population change, 2020-2025",
         "short_label": "Population change",
         "definition": "Change in municipal population between the 2020 and 2025 Censuses.",
         "unit": "%",
@@ -127,12 +128,13 @@ METRICS = [
         "unit": "index",
         "format": "index",
         "breaks": [0.3, 0.5, 0.7, 0.9],
-        "labels": ["<0.3", "0.3–0.5", "0.5–0.7", "0.7–0.9", "≥0.9"],
+        "labels": ["<0.3", "0.3-0.5", "0.5-0.7", "0.7-0.9", "≥0.9"],
         "colors": ["#E4EFEC", "#B7D6D0", "#7FB5AA", "#4A8C80", "#245E55"],
         "no_data": "#B9C2C8",
         "direction": "higher_better",
         "source": "FY2022 local finance survey",
         "note": "The 23 special wards have no municipal fiscal-strength index.",
+        "no_data_label": "Not available",
     },
     {
         "key": "station_density",
@@ -144,13 +146,60 @@ METRICS = [
         "unit": "per 100 km²",
         "format": "density",
         "breaks": [0, 1, 3, 10, 30],
-        "labels": ["No station", "0–1", "1–3", "3–10", "10–30", "≥30"],
+        "labels": ["No station", "0-1", "1-3", "3-10", "10-30", "≥30"],
         "colors": ["#D8DEE2", "#E4EEF3", "#BCD5E2", "#84B0C7", "#4D86A6", "#245F7E"],
         "no_data": "#B9C2C8",
         "direction": "higher_better",
         "source": "KSJ N02 and S12, FY2023",
         "note": "126 municipalities have no heavy-rail station. That is a measured zero, not missing data.",
     },
+]
+
+MARKET_METRIC = {
+    "key": "market_change",
+    "field": "market_change",
+    "class_field": "market_class_2023",
+    "label": "Official land price change, 2018-2023",
+    "short_label": "Price change",
+    "definition": "Median matched-site change in official land prices between 2018 and 2023. Measured only for strict market units with reportable 2023 risk.",
+    "unit": "%",
+    "format": "percent",
+    "breaks": [-10, -5, 0, 5, 10],
+    "labels": ["<-10%", "-10 to -5%", "-5 to 0%", "0 to 5%", "5 to 10%", "≥10%"],
+    "colors": ["#2C6C8A", "#8FB3C4", "#DCE7EA", "#F0E4E1", "#D89A8A", "#A63A2B"],
+    "no_data": "#B9C2C8",
+    "direction": "diverging",
+    "source": "MLIT L01 2018 and 2023",
+    "note": "657 measured units. 397 thin-market units and 5 strict units with fewer than 20 dilapidated dwellings are hatched.",
+    "source_type": "index",
+}
+
+HATCHES = {
+    "thin_market": {"label": "Market not measurable", "pattern": "thin-market"},
+    "insufficient_evidence": {
+        "label": "Insufficient evidence",
+        "pattern": "insufficient-evidence",
+    },
+}
+
+INDEX_FIELDS = [
+    "region_code",
+    "risk_rate_2023",
+    "risk_count_2023",
+    "risk_flag_2023",
+    "risk_class",
+    "persistent_high_risk",
+    "market_strict_2023",
+    "market_thin_2023",
+    "l01_change_2023",
+    "market_class_2023",
+    "forward_l01_change",
+    "forward_transaction_change",
+    "forward_flag",
+    "fiscal_strength",
+    "fiscal_flag",
+    "station_density",
+    "passengers_per_capita",
 ]
 
 
@@ -165,157 +214,196 @@ def assign_class(values: pd.Series, breaks: list[float], zero_is_class: bool = F
     return pd.Series(classes.astype(int), index=values.index)
 
 
-def round_coords(obj, ndigits: int = 3):
-    if isinstance(obj, (list, tuple)):
-        return [round_coords(item, ndigits) for item in obj]
-    if isinstance(obj, float):
-        return round(obj, ndigits)
-    return obj
-
-
-def clean(value):
+def rounded(value, digits: int = 3):
     if pd.isna(value):
         return None
-    if isinstance(value, (np.integer,)):
-        return int(value)
-    if isinstance(value, (np.floating,)):
-        return float(value)
-    return value
+    return round(float(value), digits)
 
 
-def write_json(path: Path, payload) -> None:
+def flag(value) -> int:
+    return 1 if bool(value) else 0
+
+
+def write_json(path: Path, payload) -> int:
     text = json.dumps(payload, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     path.write_text(text, encoding="utf-8")
-    compressed = gzip.compress(text.encode("utf-8"))
-    print(f"{path.name}: {len(text) / 1e6:.2f} MB raw, {len(compressed) / 1e6:.2f} MB gzip")
+    return len(text)
+
+
+def check_payload(paths: list[Path]) -> tuple[int, int]:
+    raw = gzip_size = 0
+    for path in paths:
+        data = path.read_bytes()
+        raw += len(data)
+        gzip_size += len(gzip.compress(data, mtime=0))
+    if raw > RAW_BUDGET:
+        raise SystemExit(f"Map data payload is {raw:,} bytes raw, over {RAW_BUDGET:,}")
+    if gzip_size > GZIP_BUDGET:
+        raise SystemExit(f"Map data payload is {gzip_size:,} bytes gzip, over {GZIP_BUDGET:,}")
+    return raw, gzip_size
 
 
 def main() -> None:
     panel = pd.read_csv(PANEL, dtype={"region_code": str})
-    census = pd.read_csv(CENSUS, dtype={"area_code": str})
-    fiscal = pd.read_csv(FISCAL, dtype={"area_code": str})
+    index = pd.read_csv(INDEX, dtype={"region_code": str})
+    if len(panel) != 1059 or panel["region_code"].duplicated().any():
+        raise ValueError("Panel must have 1,059 unique region codes")
+    if set(panel["region_code"]) != set(index["region_code"]):
+        raise ValueError("Panel and index region codes do not match")
 
-    if len(panel) != 1059:
-        raise ValueError(f"Expected 1,059 panel rows, found {len(panel)}")
-
-    prefectures = census.loc[census["level"] == "prefecture", ["area_code", "area_name"]]
-    pref_map = {code[:2]: name for code, name in zip(prefectures["area_code"], prefectures["area_name"])}
-
-    pop = census[["area_code", "pop_change_rate_5y"]].rename(columns={"area_code": "region_code"})
-    fis = fiscal[["area_code", "fiscal_strength_index"]].rename(columns={"area_code": "region_code"})
-
-    df = panel.merge(pop, on="region_code", how="left", validate="one_to_one")
-    df = df.merge(fis, on="region_code", how="left", validate="one_to_one")
-    df["prefecture"] = df["region_code"].str[:2].map(pref_map)
-    df["level_label"] = df["level"].map(LEVEL_LABELS)
+    panel["risk_rate_2023"] = panel["risk_rate_2023"].round(3)
+    panel["risk_rate_display"] = panel["risk_rate_2023"].apply(
+        lambda value: round(float(value), 2) if pd.notna(value) else np.nan
+    )
+    panel["market_change"] = (
+        panel["l01_matched_change_5y_pct_2023"]
+        .where(panel["market_strict_2023"] & panel["risk_flag_2023"])
+        .round(3)
+    )
 
     for metric in METRICS:
         metric["zero_is_class"] = metric["key"] == "station_density"
-        df[metric["class_field"]] = assign_class(
-            df[metric["field"]], metric["breaks"], metric.get("zero_is_class", False)
+        source = (
+            "risk_rate_display" if metric["key"] == "dilapidated" else metric["field"]
+        )
+        panel[metric["class_field"]] = assign_class(
+            panel[source], metric["breaks"], metric["zero_is_class"]
         )
 
-    boundaries = gpd.read_file(BOUNDARIES, layer="municipalities_2023")
-    boundaries = boundaries.to_crs(4326)
-    merged = boundaries.merge(
-        df,
-        left_on="unit_code",
-        right_on="region_code",
-        how="left",
-        validate="one_to_one",
+    panel["risk_class"] = assign_class(panel["risk_rate_2023"], [1, 2, 3, 5, 7])
+    panel["market_class_2023"] = assign_class(
+        panel["market_change"], MARKET_METRIC["breaks"]
     )
-    if len(merged) != 1059 or merged["region_code"].isna().any():
-        raise ValueError("Boundary and panel merge did not produce 1,059 matched units")
 
-    simplified = merged.to_crs(6933)
-    simplified["geometry"] = simplified.geometry.simplify(500, preserve_topology=True)
-    simplified = simplified.to_crs(4326)
-    simplified["geometry"] = shapely.set_precision(simplified.geometry, 0.001)
-    invalid = ~simplified.geometry.is_valid
-    if invalid.any():
-        print(f"Repairing {int(invalid.sum())} simplified geometries")
-        simplified.loc[invalid, "geometry"] = simplified.loc[invalid, "geometry"].make_valid()
-    simplified = simplified[~simplified.geometry.is_empty].copy()
-    if len(simplified) != 1059 or not simplified.geometry.is_valid.all():
-        raise ValueError("Simplified boundary layer failed validation")
+    geo = json.loads(GEOJSON.read_text(encoding="utf-8"))
+    features = geo.get("features", [])
+    if len(features) != 1059:
+        raise ValueError(f"Expected 1,059 GeoJSON features, found {len(features)}")
+    by_code = {feature["properties"]["code"]: feature for feature in features}
+    if set(by_code) != set(panel["region_code"]):
+        raise ValueError("GeoJSON and panel codes do not match")
 
-    points = simplified.geometry.representative_point()
-    simplified["lon"] = points.x.round(4)
-    simplified["lat"] = points.y.round(4)
-
-    features = []
-    panel_records = []
-    for row in simplified.itertuples():
-        data = row._asdict()
-        props = {
-            "code": data["unit_code"],
-            "name": data["unit_name_2023"],
-            "prefecture": data["prefecture"],
-            "level": data["level_label"],
-        }
-        for metric in METRICS:
-            props[metric["class_field"]] = int(data[metric["class_field"]])
-        features.append(
-            {
-                "type": "Feature",
-                "properties": props,
-                "geometry": round_coords(mapping(data["geometry"])),
-            }
+    if not OUT_PANEL.exists():
+        raise SystemExit(
+            f"Missing {OUT_PANEL}; keep the committed map records or run a full export"
         )
+    old_panel = {
+        record["code"]: record
+        for record in json.loads(OUT_PANEL.read_text(encoding="utf-8"))
+    }
 
+    panel_records = []
+    index_rows = []
+    for row in panel.itertuples():
+        feature = by_code[row.region_code]
+        for metric in METRICS:
+            feature["properties"][metric["class_field"]] = int(
+                getattr(row, metric["class_field"])
+            )
+
+        old = old_panel.get(row.region_code, {})
         record = {
-            "code": data["unit_code"],
-            "name": data["unit_name_2023"],
-            "prefecture": data["prefecture"],
-            "level": data["level_label"],
-            "lat": clean(data["lat"]),
-            "lon": clean(data["lon"]),
-            "station_count": int(data["station_count"]),
+            "code": row.region_code,
+            "name": row.region_name_2023,
+            "prefecture": row.prefecture_name,
+            "level": LEVEL_LABELS[row.level],
+            "lat": old.get("lat"),
+            "lon": old.get("lon"),
+            "station_count": int(row.station_count),
         }
         for metric in METRICS:
-            value = data[metric["field"]]
-            record[metric["key"]] = round(float(value), 2) if pd.notna(value) else None
+            value = getattr(row, metric["field"])
+            record[metric["key"]] = rounded(value, 2)
         panel_records.append(record)
 
-    geojson = {"type": "FeatureCollection", "features": features}
+        index_rows.append(
+            [
+                row.region_code,
+                rounded(row.risk_rate_2023),
+                int(row.risk_count_2023),
+                flag(row.risk_flag_2023),
+                int(row.risk_class),
+                flag(row.persistent_high_risk),
+                flag(row.market_strict_2023),
+                flag(row.market_thin_2023),
+                rounded(row.market_change),
+                int(row.market_class_2023),
+                rounded(row.l01_matched_change_2024_2026)
+                if bool(row.forward_market_flag)
+                else None,
+                rounded(row.transaction_change_2024_2025)
+                if bool(row.forward_transaction_flag)
+                else None,
+                flag(row.forward_market_flag),
+                rounded(row.fiscal_strength_index),
+                flag(row.fiscal_flag),
+                rounded(row.station_density_per_100km2),
+                rounded(row.passengers_per_capita),
+            ]
+        )
+
+    metrics_meta = {
+        metric["key"]: {
+            key: value
+            for key, value in metric.items()
+            if key not in {"field", "class_field", "zero_is_class"}
+        }
+        for metric in METRICS
+    }
+    metrics_meta["market_change"] = {
+        key: value
+        for key, value in MARKET_METRIC.items()
+        if key not in {"field", "class_field"}
+    }
+    metrics_meta["market_change"]["source_type"] = "index"
+
+    coverage = {
+        "missing_towns_villages": 682,
+        "fiscal_no_data": int(panel["fiscal_strength_index"].isna().sum()),
+        "change_no_data": int(
+            panel["dilapidated_other_rate_change_2018_2023"].isna().sum()
+        ),
+        "zero_station": int((panel["station_density_per_100km2"] == 0).sum()),
+        "thin_market": int(panel["market_thin_2023"].sum()),
+        "insufficient_risk": int(panel["insufficient_risk"].sum()),
+        "strict_low_count": int(
+            (panel["market_strict_2023"] & ~panel["risk_flag_2023"]).sum()
+        ),
+        "market_measured": int(panel["market_change"].notna().sum()),
+    }
+
     meta = {
         "build_date": date.today().isoformat(),
         "unit_count": 1059,
-        "coverage": {
-            "missing_towns_villages": 682,
-            "fiscal_no_data": int(df["fiscal_strength_index"].isna().sum()),
-            "change_no_data": int(df["dilapidated_other_rate_change_2018_2023"].isna().sum()),
-            "zero_station": int((df["station_density_per_100km2"] == 0).sum()),
-        },
-        "metrics": {
-            metric["key"]: {
-                key: value
-                for key, value in metric.items()
-                if key not in {"field", "class_field", "zero_is_class"}
-            }
-            for metric in METRICS
-        },
+        "coverage": coverage,
+        "metrics": metrics_meta,
+        "hatches": HATCHES,
         "sources": [
             "Housing and Land Survey 2023, Statistics Bureau of Japan",
             "2018 Housing and Land Survey",
             "2020 and 2025 Censuses",
             "FY2022 local finance survey",
             "KSJ N02 and S12, FY2023",
+            "MLIT L01 2018 and 2023",
             "GSI pale basemap",
         ],
     }
 
-    write_json(OUT_GEOJSON, geojson)
+    write_json(OUT_GEOJSON, geo)
     write_json(OUT_PANEL, panel_records)
+    write_json(OUT_INDEX, [INDEX_FIELDS] + index_rows)
     write_json(OUT_META, meta)
+    raw, gzip_size = check_payload([OUT_GEOJSON, OUT_PANEL, OUT_INDEX, OUT_META])
 
     print(f"Features: {len(features):,}; panel records: {len(panel_records):,}")
     print(
         "Coverage:",
-        f"fiscal no data {meta['coverage']['fiscal_no_data']},",
-        f"change no data {meta['coverage']['change_no_data']},",
-        f"zero station {meta['coverage']['zero_station']}",
+        f"thin market {coverage['thin_market']},",
+        f"insufficient risk {coverage['insufficient_risk']},",
+        f"strict low-count {coverage['strict_low_count']},",
+        f"market measured {coverage['market_measured']}",
     )
+    print(f"Data payload: {raw:,} bytes raw, {gzip_size:,} bytes gzip")
 
 
 if __name__ == "__main__":

@@ -6,6 +6,7 @@ const state = {
   meta: null,
   panel: [],
   panelByCode: new Map(),
+  indexByCode: new Map(),
   map: null,
   layer: null,
   mapReady: false,
@@ -58,6 +59,45 @@ async function loadJson(name) {
   return response.json();
 }
 
+function parseIndex(payload) {
+  if (!Array.isArray(payload) || payload.length < 2) {
+    throw new Error("Index data is not a header plus rows");
+  }
+  const [header, ...rows] = payload;
+  if (!header.includes("region_code")) {
+    throw new Error("Index header has no region_code");
+  }
+  return rows.map((row) => {
+    if (row.length !== header.length) {
+      throw new Error("Index row shape does not match the header");
+    }
+    return Object.fromEntries(header.map((key, i) => [key, row[i]]));
+  });
+}
+
+function installPatterns() {
+  if (document.getElementById("map-patterns")) return;
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.id = "map-patterns";
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("width", "0");
+  svg.setAttribute("height", "0");
+  svg.style.position = "absolute";
+  svg.innerHTML = `
+    <defs>
+      <pattern id="thin-market" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="7" height="7" fill="#E8EDF0"></rect>
+        <line x1="0" y1="0" x2="0" y2="7" stroke="#6F7C84" stroke-width="1.4"></line>
+      </pattern>
+      <pattern id="insufficient-evidence" width="7" height="7" patternUnits="userSpaceOnUse">
+        <rect width="7" height="7" fill="#F2E6E2"></rect>
+        <path d="M0,0 L7,7 M7,0 L0,7" stroke="#8C2F25" stroke-width="1"></path>
+      </pattern>
+    </defs>
+  `;
+  document.body.append(svg);
+}
+
 function escapeHtml(value) {
   return String(value)
     .replaceAll("&", "&amp;")
@@ -77,8 +117,13 @@ function number(value, digits) {
 function formatValue(metric, recordOrValue) {
   const isRecord = typeof recordOrValue === "object" && recordOrValue !== null;
   const value = isRecord ? recordOrValue[metric.key] : recordOrValue;
-  if (value === null || value === undefined || Number.isNaN(value)) return "No data";
-  if (metric.format === "percent") return `${number(value, 1)}%`;
+  if (value === null || value === undefined || Number.isNaN(value)) {
+    if (isRecord && metric.key === "fiscal" && recordOrValue.level === "Special ward") {
+      return "Not available";
+    }
+    return "No data";
+  }
+  if (metric.format === "percent") return `${number(value, 2)}%`;
   if (metric.format === "pp") return `${value > 0 ? "+" : ""}${number(value, 1)} pp`;
   if (metric.format === "index") return number(value, 2);
   if (metric.format === "density") {
@@ -93,14 +138,27 @@ function formatValue(metric, recordOrValue) {
 
 function styleForFeature(feature) {
   const metric = state.meta.metrics[state.metric];
-  const cls = feature.properties[`class_${state.metric}`];
-  const fill = cls === 0 || cls == null ? metric.no_data : metric.colors[cls - 1];
+  const record = state.panelByCode.get(feature.properties.code) || {};
+  const cls = state.metric === "market_change"
+    ? record.market_class
+    : feature.properties[`class_${state.metric}`];
+  let fill = cls === 0 || cls == null ? metric.no_data : metric.colors[cls - 1];
+  if (state.metric === "dilapidated" && record.risk_flag_2023 === 0) {
+    fill = "url(#insufficient-evidence)";
+  }
+  if (state.metric === "market_change") {
+    if (record.market_thin_2023 === 1) {
+      fill = "url(#thin-market)";
+    } else if (record.risk_flag_2023 === 0) {
+      fill = "url(#insufficient-evidence)";
+    }
+  }
   return {
     color: "rgba(255,255,255,0.88)",
     weight: 0.7,
     opacity: 1,
     fillColor: fill,
-    fillOpacity: 0.82,
+    fillOpacity: 0.88,
   };
 }
 
@@ -111,13 +169,25 @@ function popupHtml(record) {
       return `<dt>${escapeHtml(metric.short_label)}</dt><dd>${escapeHtml(formatValue(metric, record))}</dd>`;
     })
     .join("");
+  const risk = record.risk_flag_2023 === 0
+    ? "Insufficient evidence (fewer than 20)"
+    : `${number(record.risk_count_2023, 0)} dilapidated dwellings`;
+  const market = record.market_thin_2023 === 1
+    ? "Market not measurable"
+    : record.risk_flag_2023 === 0
+      ? "Insufficient risk evidence"
+      : "Measured";
   return `
     <div class="popup">
       <p class="popup-kicker">${escapeHtml(record.prefecture)}</p>
       <h3>${escapeHtml(record.name)}</h3>
       <p class="popup-level">${escapeHtml(record.level)}</p>
       <dl>${rows}</dl>
-      <p class="popup-source">Housing and Land Survey 2023; Census 2020 and 2025; FY2022 fiscal; KSJ N02 and S12.</p>
+      <dl class="popup-status">
+        <dt>Risk evidence</dt><dd>${escapeHtml(risk)}</dd>
+        <dt>Market status</dt><dd>${escapeHtml(market)}</dd>
+      </dl>
+      <p class="popup-source">Housing and Land Survey 2023; Census 2020 and 2025; FY2022 fiscal; KSJ N02 and S12; MLIT L01 2018 and 2023.</p>
     </div>
   `;
 }
@@ -222,13 +292,42 @@ function legendRow(color, label) {
   return row;
 }
 
+function legendHatch(kind, label) {
+  const row = document.createElement("div");
+  row.className = "legend-row";
+  const swatch = document.createElement("span");
+  swatch.className = "legend-swatch legend-hatch";
+  swatch.dataset.hatch = kind;
+  const text = document.createElement("span");
+  text.textContent = label;
+  row.append(swatch, text);
+  return row;
+}
+
 function renderLegend(key, metric) {
   els.legend.replaceChildren();
   metric.labels.forEach((label, index) => {
     els.legend.append(legendRow(metric.colors[index], label));
   });
   const hasNoData = state.panel.some((record) => record[key] == null);
-  if (hasNoData) els.legend.append(legendRow(metric.no_data, "No data"));
+  if (hasNoData && !["dilapidated", "market_change"].includes(state.metric)) {
+    els.legend.append(
+      legendRow(metric.no_data, metric.no_data_label || "No data")
+    );
+  }
+  if (state.metric === "dilapidated") {
+    els.legend.append(
+      legendHatch("insufficient", state.meta.hatches.insufficient_evidence.label)
+    );
+  }
+  if (state.metric === "market_change") {
+    els.legend.append(
+      legendHatch("thin", state.meta.hatches.thin_market.label)
+    );
+    els.legend.append(
+      legendHatch("insufficient", state.meta.hatches.insufficient_evidence.label)
+    );
+  }
 }
 
 function median(values) {
@@ -261,7 +360,39 @@ function renderSummary(key, metric) {
   els.summary.append(summaryRow("Median", formatValue(metric, median(values))));
   els.summary.append(summaryRow("90th percentile", formatValue(metric, percentile(values, 0.9))));
   els.summary.append(summaryRow("With data", number(values.length, 0)));
-  if (missing > 0) els.summary.append(summaryRow("No data", number(missing, 0)));
+  if (missing > 0 && !["dilapidated", "market_change"].includes(state.metric)) {
+    els.summary.append(
+      summaryRow(metric.no_data_label || "No data", number(missing, 0))
+    );
+  }
+  if (state.metric === "dilapidated") {
+    els.summary.append(
+      summaryRow(
+        "Insufficient evidence",
+        number(state.panel.filter((record) => record.risk_flag_2023 === 0).length, 0)
+      )
+    );
+  }
+  if (state.metric === "market_change") {
+    els.summary.append(
+      summaryRow(
+        "Market not measurable",
+        number(state.panel.filter((record) => record.market_thin_2023 === 1).length, 0)
+      )
+    );
+    els.summary.append(
+      summaryRow(
+        "Insufficient evidence",
+        number(
+          state.panel.filter(
+            (record) =>
+              record.market_strict_2023 === 1 && record.risk_flag_2023 === 0
+          ).length,
+          0
+        )
+      )
+    );
+  }
 }
 
 function rankRow(record, metric) {
@@ -343,23 +474,54 @@ function resetView() {
 async function init() {
   setStatus("Loading map data…");
   try {
-    const [meta, panel, geojson] = await Promise.all([
+    const [meta, panel, indexPayload, geojson] = await Promise.all([
       loadJson("meta.json"),
       loadJson("panel.json"),
+      loadJson("index.json"),
       loadJson("municipalities.geojson"),
     ]);
+    const indexRecords = parseIndex(indexPayload);
     if (!Array.isArray(panel) || panel.length !== meta.unit_count) {
       throw new Error("Panel record count does not match metadata");
+    }
+    if (indexRecords.length !== meta.unit_count) {
+      throw new Error("Index record count does not match metadata");
     }
     if (!geojson.features || geojson.features.length !== meta.unit_count) {
       throw new Error("Feature count does not match metadata");
     }
+
+    const indexByCode = new Map(
+      indexRecords.map((record) => [record.region_code, record])
+    );
     state.meta = meta;
-    state.panel = panel;
-    state.panelByCode = new Map(panel.map((record) => [record.code, record]));
+    state.indexByCode = indexByCode;
+    state.panel = panel.map((record) => {
+      const index = indexByCode.get(record.code);
+      if (!index) throw new Error(`Index record missing for ${record.code}`);
+      return {
+        ...record,
+        risk_rate_2023: index.risk_rate_2023,
+        risk_count_2023: index.risk_count_2023,
+        risk_flag_2023: index.risk_flag_2023,
+        risk_class: index.risk_class,
+        persistent_high_risk: index.persistent_high_risk,
+        market_strict_2023: index.market_strict_2023,
+        market_thin_2023: index.market_thin_2023,
+        market_change: index.l01_change_2023,
+        market_class: index.market_class_2023,
+        fiscal_flag: index.fiscal_flag,
+        forward_flag: index.forward_flag,
+      };
+    });
+    state.panelByCode = new Map(
+      state.panel.map((record) => [record.code, record])
+    );
+
     const requested = new URLSearchParams(window.location.search).get("metric");
     if (requested && meta.metrics[requested]) state.metric = requested;
     if (els.select) els.select.value = state.metric;
+    installPatterns();
     initMap(geojson);
     setMetric(state.metric);
   } catch (error) {
