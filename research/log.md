@@ -5,6 +5,21 @@
 
 ---
 
+## 2026-12-03 — Phase 1 Build Sprint 3
+
+- **Action:** Ran the frozen H3a and H3b models, wrote the validation report and hypothesis table, and added validation tests.
+- **Pre-registration:** SHA-256 verified against `outputs/pre_registration_hash.txt`.
+- **Samples:** H3a 663; H3b price 659; H3b transactions 659. All 47 prefectures. H3b gate 398 passed.
+- **H3a:** negative and precise. Continuous coefficient -1.983 per pp risk (95% CI -3.481 to -0.485). Quintile 5 minus quintile 1 = -13.141 pp (95% CI -17.138 to -9.145). L02 and matched-site-weighted models agree. Reading: reflected.
+- **H3b price:** negative and precise on the pre-registered quintile difference. Quintile 5 minus quintile 1 = -8.847 pp (95% CI -12.452 to -5.242). L02 and matched-site-weighted models agree. Continuous coefficient is near zero and imprecise. Reading: reflected, as a tail association.
+- **H3b transactions:** quintile difference -0.840 pp (95% CI -5.754 to 4.074). Reading: inconclusive.
+- **Overall:** inconclusive. Both price tests point to reflection, but the transaction test is too imprecise to complete the pre-registered sign combination.
+- **Outputs:** `outputs/validation_report.md`; `outputs/hypothesis_results.csv`; `tests/test_validation.py`; updated `src/run_phase1.py` and `tests/test_phase1_pipeline.py`.
+- **Tests:** 18 pass.
+- **Next:** Sprint 4, coverage appendix, map export, and feature freeze.
+
+---
+
 ## 2026-12-03 — Phase 1 Build Sprint 2
 
 - **Action:** Built the Phase 1 index, the 3 risk by 4 outcome partition table for both windows, and the offline pipeline entry point.

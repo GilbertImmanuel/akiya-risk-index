@@ -98,6 +98,14 @@ The full column list, sources, and missing rules are in `../docs/data_dictionary
 
 `../outputs/market_partition.csv` is the long 3 risk by 4 outcome table for both windows. It has 24 rows and includes zero-count cells. Each window sums to 1,059 units.
 
+## Validation outputs
+
+`../outputs/validation_report.md` contains the pre-registered H3a and H3b results, sample flow, robustness checks, sign combination, and limits.
+
+`../outputs/hypothesis_results.csv` is the machine-readable hypothesis table. It has seven rows: H3a equal, H3a weighted, H3a L02, H3b price equal, H3b price weighted, H3b price L02, and H3b transactions.
+
+The primary quantity is the top-versus-bottom risk quintile difference. The report also shows the continuous model coefficient. H3a and H3b price point in the reflected direction. The H3b transaction test is inconclusive, so the overall lag question is inconclusive.
+
 ### Attribution
 
 Source: MLIT Real Estate Information Library; MLIT National Land Numerical Information L01 and L02; Statistics Bureau of Japan for total dwellings.

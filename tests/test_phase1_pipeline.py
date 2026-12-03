@@ -19,5 +19,10 @@ def test_offline_pipeline() -> None:
 
     index = pd.read_csv(ROOT / "data" / "processed" / "index_v1.csv")
     partition = pd.read_csv(ROOT / "outputs" / "market_partition.csv")
+    results = pd.read_csv(ROOT / "outputs" / "hypothesis_results.csv")
+    report = ROOT / "outputs" / "validation_report.md"
     assert len(index) == 1059
     assert len(partition) == 24
+    assert len(results) == 7
+    assert report.exists()
+    assert "Validation:" in result.stdout

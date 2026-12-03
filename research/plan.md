@@ -162,8 +162,8 @@ The Phase 0 gate.
 ### 1b. Index and market tests
 
 - [x] Headline risk: 2023 dilapidated “other vacant” rate, minimum 20 dwellings.
-- [ ] H3a: 2018 risk to 2018–2023 L01 change, n = 663.
-- [ ] H3b: 2023 risk to 2024–2026 L01 change and 2024–2025 transaction change.
+- [x] H3a: 2018 risk to 2018–2023 L01 change, n = 663. **Reflected.**
+- [x] H3b: 2023 risk to 2024–2026 L01 change and 2024–2025 transaction change. **Price reflected; transactions inconclusive.**
 - [x] Descriptive activation, fiscal strength, and demographic context.
 - [x] 3 risk by 4 outcome partition table, not a policy typology.
 - [x] Output `index_v1.csv` and `outputs/market_partition.csv`; validation report in Sprint 3.
@@ -171,10 +171,10 @@ The Phase 0 gate.
 ### 1c. Validation and coverage
 
 - [x] H3b coverage gate: 398 units or no lag test. **Passed: 659 units for both outcomes.**
-- [ ] L02 robustness, prefecture-clustered errors, equal and matched-site weights.
+- [x] L02 robustness, prefecture-clustered errors, equal and matched-site weights.
 - [ ] Rank stability and approximate survey band.
 - [ ] 682 coverage appendix, 29 dropped towns, 23 special wards, 397 thin units, 2 2023-only units.
-- [ ] Output validation report and coverage appendix.
+- [x] Output validation report; coverage appendix in Sprint 4.
 
 ### 1d. Publication v1
 

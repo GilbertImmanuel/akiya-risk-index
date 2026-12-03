@@ -47,9 +47,12 @@ def main() -> None:
         run("14_market_panel.py", "--forward")
         run("17_phase1_panel.py")
     run("05_index.py")
+    run("06_validate.py")
 
     print(f"Index: {ROOT / 'data' / 'processed' / 'index_v1.csv'}", flush=True)
     print(f"Partition: {ROOT / 'outputs' / 'market_partition.csv'}", flush=True)
+    print(f"Validation: {ROOT / 'outputs' / 'validation_report.md'}", flush=True)
+    print(f"Hypothesis table: {ROOT / 'outputs' / 'hypothesis_results.csv'}", flush=True)
 
 
 if __name__ == "__main__":
