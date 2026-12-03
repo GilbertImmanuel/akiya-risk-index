@@ -49,15 +49,15 @@ H3b is the 2023 risk to 2024-2026 price change and 2024-2025 transaction change 
 
 | Step | Units |
 |---|---:|
-| 2023 strict market units | 662 |
-| Strict units with at least 20 dilapidated dwellings in 2023 | 657 |
-| H3b price sample: 2024 and 2026 L01 points at least 5, at least 3 matched sites | 646 |
-| H3b transaction sample: strict and at least one 2024 and 2025 transaction | 657 |
+| 2023 strict market units, for comparison | 662 |
+| H3b sample: 2023 count at least 20, 2023 transactions at least 10, 2024 and 2026 L01 points at least 5, at least 3 matched sites | 659 |
+| H3b price sample with a complete 2024-2026 change | 659 |
+| H3b transaction sample with 2024 and 2025 transactions | 659 |
 
-- Missing from the price sample: 16 units, or 2.42% of the 662 strict units. This is below the 20% stop rule.
-- No prefecture has less than 50% of its strict units in the price sample. The lowest is Saga at 75.0% (3 of 4), then Miyazaki at 80.0% (4 of 5).
+- The H3b sample is 659 units, 3 fewer than the 662 strict units. This is not a row loss; the definitions differ because H3b does not require the 2018 L01 threshold.
+- No prefecture has less than 50% of its strict units in the H3b sample. The lowest is Saga at 75.0% (3 of 4), then Miyazaki at 80.0% (4 of 5).
 - The 398-unit gate passes. H3b is testable.
-- The 2024 to 2026 L01 change has a median of +0.95%, a mean of +2.92%, and a range of -7.53% to +30.87% in the 646-unit sample. There is enough variation to estimate the model.
+- The 2024 to 2026 L01 change has a median of +0.95%, a mean of +3.07%, and a range of -7.53% to +31.03% in the 659-unit sample. There is enough variation to estimate the model.
 
 **Decision:** keep H3b in v1. Do not drop it for coverage.
 
@@ -65,7 +65,7 @@ H3b is the 2023 risk to 2024-2026 price change and 2024-2025 transaction change 
 
 - XIT001 records are reported transactions, not a census. Rural counts remain thin.
 - L01 2026 refers to January 2026. The 2023 risk measure is October 2023, so the time order is clean.
-- The 16 units missing from the price sample are not imputed. They stay in the panel and are reported in the H3b flow table.
+- The 3 units outside the H3b sample are not imputed. They stay in the panel and are reported in the H3b flow table.
 - The forward L01 and L02 field maps were verified against the official 2024 data dictionary, not against positional assumptions.
 
 ## Reproduction

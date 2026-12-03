@@ -264,7 +264,7 @@ H3a is an association test. It cannot prove that the market was slow. The 2018 p
 
 **Sample:** units with at least 20 dilapidated other-vacant dwellings in 2023, at least 10 reported transactions in 2023, at least 5 L01 points in 2024 and 2026, and at least 3 matched L01 sites between 2024 and 2026. The sample is defined on 2023 baseline data and 2024-2026 price points, not on 2025 transactions.
 
-The flow is 1,059 units, 662 strict market units, 657 eligible after the 20-dwelling rule, and N with complete 2024/2026 L01 and 2023 transactions. The estimation sample must contain at least 398 units. If N is below 398, H3b is not testable. The validation report shows the flow table and the final n.
+The flow is 1,059 units, 1,046 with a reportable 2023 risk rate, 659 with the pre-registered 2023 baseline and 2024/2026 L01 sample, and N with complete outcomes. The estimation sample must contain at least 398 units. If N is below 398, H3b is not testable. The validation report shows the flow table and the final n.
 
 **Outcomes:**
 
@@ -624,7 +624,7 @@ All rate columns are float percentages. All counts are integers. All flags are b
 **`src/14_market_panel.py`**
 
 - Add 2024, 2025, and 2026. Keep 2018 and 2023.
-- Use the 2023 field maps for 2024 and 2026: L01 `L01_022` and `L01_027`; L02 `L02_020` and `L02_025`.
+- Use the verified 2024 and 2026 field maps. L01 changed in 2024: `L01_001` code, `L01_028` use, `L01_008` price, and site parts `L01_002` and `L01_003`. L02 keeps `L02_020` and `L02_025`. See `outputs/sprint0_forward_market_check.md`.
 - Compute 2024-2026 matched change and 2024-2025 transaction change.
 - Write `data/processed/market_panel_forward.csv` with one row per region-year. The panel build pivots it to wide.
 

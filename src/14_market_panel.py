@@ -6,6 +6,7 @@ field maps below are explicit. Do not replace them with positional assumptions.
 Run:
     uv run python src/14_market_panel.py --scope pilot
     uv run python src/14_market_panel.py --scope full
+    uv run python src/14_market_panel.py --forward
 """
 
 from __future__ import annotations
@@ -27,9 +28,12 @@ config = importlib.import_module("00_config")
 PILOT_PREFECTURES = ["13", "20", "39"]
 ALL_PREFECTURES = [f"{code:02d}" for code in range(1, 48)]
 YEARS = [2018, 2023]
+FORWARD_YEARS = [2024, 2025, 2026]
+FORWARD_LAND_YEARS = [2024, 2026]
 
 PANEL = config.DATA_PROCESSED / "vacancy_panel_2018_2023.csv"
 PILOT = config.DATA_PROCESSED / "pilot_panel_v2.csv"
+FORWARD_PANEL = config.DATA_PROCESSED / "market_panel_forward.csv"
 CENSUS = config.DATA_INTERIM / "census_2025.csv"
 WARD_MAP = config.DATA_INTERIM / "ward_to_city_2023.csv"
 
@@ -242,6 +246,59 @@ def aggregate_land_prices(
             "median": f"{dataset.lower()}_price_median_yen_m2",
             "matched_sites": f"{dataset.lower()}_matched_sites",
             "matched_change": f"{dataset.lower()}_matched_change_5y_pct",
+        }
+    )
+    print(f"{dataset} matched sites: {len(matched):,}; units with changed boundary: {moved:,}")
+    return out
+
+
+def aggregate_forward_land_prices(
+    dataset: str, ward_map: dict[str, str], panel_codes: set[str]
+) -> pd.DataFrame:
+    frames = {}
+    for year in FORWARD_LAND_YEARS:
+        print(f"{dataset} {year}:")
+        frames[year] = load_ksj(dataset, year, ward_map, panel_codes)
+
+    levels = []
+    for year, df in frames.items():
+        agg = (
+            df.groupby("region_code")
+            .agg(points=("price", "size"), median=("price", "median"))
+            .reset_index()
+        )
+        agg["year"] = year
+        levels.append(agg)
+    levels = pd.concat(levels, ignore_index=True)
+
+    left = frames[2024][["site_key", "price", "region_code"]].rename(
+        columns={"price": "price_2024", "region_code": "region_2024"}
+    )
+    right = frames[2026][["site_key", "price", "region_code"]].rename(
+        columns={"price": "price_2026", "region_code": "region_2026"}
+    )
+    matched = left.merge(right, on="site_key", how="inner")
+    moved = int((matched["region_2024"] != matched["region_2026"]).sum())
+    matched["change"] = (matched["price_2026"] / matched["price_2024"] - 1) * 100
+    matched_agg = (
+        matched.groupby("region_2026")
+        .agg(matched_sites=("change", "size"), matched_change=("change", "median"))
+        .reset_index()
+        .rename(columns={"region_2026": "region_code"})
+    )
+    matched_agg["year"] = 2026
+
+    out = levels.merge(matched_agg, on=["region_code", "year"], how="left")
+    mask_2026 = out["year"] == 2026
+    out.loc[mask_2026, "matched_sites"] = (
+        out.loc[mask_2026, "matched_sites"].fillna(0).astype(int)
+    )
+    out = out.rename(
+        columns={
+            "points": f"{dataset.lower()}_price_points",
+            "median": f"{dataset.lower()}_price_median_yen_m2",
+            "matched_sites": f"{dataset.lower()}_matched_sites",
+            "matched_change": f"{dataset.lower()}_matched_change_2024_2026",
         }
     )
     print(f"{dataset} matched sites: {len(matched):,}; units with changed boundary: {moved:,}")
@@ -507,11 +564,108 @@ def build_panel(scope: str) -> None:
     print(f"Scope: {scope}; market rows: {len(out):,}")
 
 
+def build_forward_panel() -> None:
+    panel = pd.read_csv(PANEL, dtype={"region_code": str})
+    universe = panel["region_code"].tolist()
+    panel_codes = set(universe)
+    ward_map = load_ward_map()
+
+    transaction_frames = []
+    for year in [2024, 2025]:
+        print(f"XIT001 {year}:")
+        transaction_frames.append(
+            load_transactions(year, ALL_PREFECTURES, ward_map, panel_codes)
+        )
+    transactions = aggregate_transactions(
+        pd.concat(transaction_frames, ignore_index=True)
+    )
+
+    l01 = aggregate_forward_land_prices("L01", ward_map, panel_codes)
+    l02 = aggregate_forward_land_prices("L02", ward_map, panel_codes)
+
+    grid = pd.MultiIndex.from_product(
+        [universe, FORWARD_YEARS], names=["region_code", "year"]
+    ).to_frame(index=False)
+    out = (
+        grid.merge(transactions, on=["region_code", "year"], how="left")
+        .merge(l01, on=["region_code", "year"], how="left")
+        .merge(l02, on=["region_code", "year"], how="left")
+    )
+
+    type_count_cols = [
+        "transaction_count_land",
+        "transaction_count_house",
+        "transaction_count_condo",
+    ]
+    tx_mask = out["year"].isin([2024, 2025])
+    out.loc[tx_mask, type_count_cols] = (
+        out.loc[tx_mask, type_count_cols].fillna(0).astype(int)
+    )
+    out["transaction_count"] = out[type_count_cols].sum(axis=1).where(tx_mask)
+
+    land_mask = out["year"].isin(FORWARD_LAND_YEARS)
+    for column in ["l01_price_points", "l02_price_points"]:
+        out.loc[land_mask, column] = out.loc[land_mask, column].fillna(0).astype(int)
+        out[column] = out[column].astype("Int64")
+
+    match_mask = out["year"] == 2026
+    for column in ["l01_matched_sites", "l02_matched_sites"]:
+        out.loc[match_mask, column] = out.loc[match_mask, column].fillna(0).astype(int)
+        out[column] = out[column].astype("Int64")
+
+    wide_tx = out[tx_mask].pivot(
+        index="region_code", columns="year", values="transaction_count"
+    )
+    change = (wide_tx[2025] / wide_tx[2024].where(wide_tx[2024] > 0) - 1) * 100
+    out["transaction_change_2024_2025"] = np.nan
+    out.loc[out["year"] == 2025, "transaction_change_2024_2025"] = out.loc[
+        out["year"] == 2025, "region_code"
+    ].map(change)
+
+    out = out.sort_values(["region_code", "year"]).reset_index(drop=True)
+
+    if out[["region_code", "year"]].duplicated().any():
+        raise ValueError("Duplicate region_code and year in forward market panel")
+    if len(out) != len(universe) * len(FORWARD_YEARS):
+        raise ValueError(
+            f"Expected {len(universe) * len(FORWARD_YEARS)} rows, found {len(out)}"
+        )
+    tx_rows = out[tx_mask]
+    if not (
+        tx_rows["transaction_count"] == tx_rows[type_count_cols].sum(axis=1)
+    ).all():
+        raise ValueError("transaction_count does not equal the asset-type counts")
+    for column in ["l01_price_median_yen_m2", "l02_price_median_yen_m2"]:
+        points = out[column.replace("_median_yen_m2", "_points")]
+        if not out.loc[points > 0, column].gt(0).all():
+            raise ValueError(f"{column} is missing where points exist")
+
+    out.to_csv(FORWARD_PANEL, index=False, encoding="utf-8")
+    print(f"\nWrote {FORWARD_PANEL} ({len(out):,} rows)")
+    for year in FORWARD_YEARS:
+        x = out[out["year"] == year]
+        print(
+            f"{year}: transactions {int(x['transaction_count'].notna().sum()):,} units; "
+            f"L01 points {int(x['l01_price_points'].gt(0).sum()):,}; "
+            f"L02 points {int(x['l02_price_points'].gt(0).sum()):,}"
+        )
+    matched = out[out["year"] == 2026]
+    print(f"2024-2026 L01 matched sites >=3: {int(matched['l01_matched_sites'].ge(3).sum()):,} units")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scope", choices=["pilot", "full"], default="pilot")
+    parser.add_argument(
+        "--forward",
+        action="store_true",
+        help="Build the 2024-2026 forward market panel instead of the 2018/2023 panel",
+    )
     args = parser.parse_args()
-    build_panel(args.scope)
+    if args.forward:
+        build_forward_panel()
+    else:
+        build_panel(args.scope)
 
 
 if __name__ == "__main__":

@@ -59,16 +59,28 @@ Twelve units have no residential L01 points in 2023. Two units have no reported 
 
 ```bash
 uv run python src/08_download_ksj.py L01_2018 L01_2023 L02_2018 L02_2023
+uv run python src/08_download_ksj.py L01_2024 L01_2026 L02_2024 L02_2026
 uv run python src/13_market_pull.py --scope pilot
 uv run python src/14_market_panel.py --scope pilot
 uv run python src/13_market_pull.py --scope full
+uv run python src/13_market_pull.py --scope full --years 2024 2025
 uv run python src/14_market_panel.py --scope full
+uv run python src/14_market_panel.py --forward
+uv run python src/17_phase1_panel.py
 uv run pytest
 ```
 
 Raw downloads are git-ignored. The manifests `data/raw/reinfolib_manifest.json` and `data/raw/ksj_manifest.json` are committed. The processed CSVs are committed.
 
-Forward raw data for H3b are downloaded but are not yet in `market_panel.csv`. L01 and L02 2024 and 2026, and XIT001 2024 and 2025, are in `data/raw/`. Sprint 1 builds `market_panel_forward.csv` from them. The field-map check and coverage counts are in `../outputs/sprint0_forward_market_check.md`.
+Forward raw data for H3b are downloaded but are not yet in `market_panel.csv`. L01 and L02 2024 and 2026, and XIT001 2024 and 2025, are in `data/raw/`. The field-map check and coverage counts are in `../outputs/sprint0_forward_market_check.md`.
+
+## Phase 1 panels
+
+`market_panel_forward.csv` is the long forward market panel: one row per municipal unit and year, 3,177 rows for 2024, 2025, and 2026. L01 2024 and 2026 cover 1,048 units each; L02 covers 1,058 each; XIT001 2024 and 2025 cover 1,058 units each. The 2024-2026 L01 match has at least three sites in 897 units.
+
+`panel_v1.csv` is the 1,059-unit analysis panel. It joins the 2018/2023 base panel, the forward market panel, the 2025 Census, FY2022 fiscal strength, and accessibility. It has 1,046 reportable risk values, 13 insufficient-evidence units, 1,040 persistence values, 34 persistent high-risk units, 662 strict 2023 market units, 397 thin units, and a 659-unit H3b sample for both outcomes.
+
+The full column list, sources, and missing rules are in `../docs/data_dictionary.md`. QA is in `../outputs/panel_v1_qa.md`.
 
 ### Attribution
 

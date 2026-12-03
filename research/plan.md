@@ -148,16 +148,16 @@ The Phase 0 gate.
 
 **Design approved:** 2026-12-02. `phase1-design.md`; pre-registration `phase1-pre-registration.md`.
 
-**Sprint 0 complete:** forward L01/L02 2024/2026 and XIT001 2024/2025 pulled; field maps verified; H3b testable at 646 price units and 657 transaction units. See `../outputs/sprint0_forward_market_check.md`.
+**Sprint 0 complete:** forward L01/L02 2024/2026 and XIT001 2024/2025 pulled; field maps verified; H3b testable at 659 units for both outcomes. See `../outputs/sprint0_forward_market_check.md`.
 
 ### 1a. Panel build
 
-- [ ] Join vacancy, dwellings, census, fiscal, accessibility, and market data.
-- [ ] Add risk counts, risk rate, 20-dwelling flag, 2018 persistence rate, and survivor flags.
-- [ ] Add strict market, thin market, forward market, and 2023-only flags.
-- [ ] QA missingness, outliers, duplicate codes, and boundary changes.
-- [ ] Write the data dictionary and QA report.
-- [ ] Output `panel_v1.csv`.
+- [x] Join vacancy, dwellings, census, fiscal, accessibility, and market data.
+- [x] Add risk counts, risk rate, 20-dwelling flag, 2018 persistence rate, and survivor flags.
+- [x] Add strict market, thin market, forward market, and 2023-only flags.
+- [x] QA missingness, outliers, duplicate codes, and boundary changes.
+- [x] Write the data dictionary and QA report.
+- [x] Output `panel_v1.csv`.
 
 ### 1b. Index and market tests
 
@@ -170,7 +170,7 @@ The Phase 0 gate.
 
 ### 1c. Validation and coverage
 
-- [x] H3b coverage gate: 398 units or no lag test. **Passed: 646 price, 657 transactions.**
+- [x] H3b coverage gate: 398 units or no lag test. **Passed: 659 units for both outcomes.**
 - [ ] L02 robustness, prefecture-clustered errors, equal and matched-site weights.
 - [ ] Rank stability and approximate survey band.
 - [ ] 682 coverage appendix, 29 dropped towns, 23 special wards, 397 thin units, 2 2023-only units.

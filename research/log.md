@@ -5,6 +5,20 @@
 
 ---
 
+## 2026-12-03 — Phase 1 Build Sprint 1
+
+- **Action:** Built the forward market panel and the 1,059-unit Phase 1 analysis panel.
+- **Forward panel:** `market_panel_forward.csv` has 3,177 rows, 1,059 units x 2024/2025/2026. L01 2024 and 2026 cover 1,048 units each; L02 covers 1,058 each; XIT001 2024 and 2025 cover 1,058 units each. The 2024-2026 L01 match has at least three sites in 897 units.
+- **Panel:** `panel_v1.csv` has 1,059 rows and 67 columns. It joins the 2018/2023 base, forward market, 2025 Census, FY2022 fiscal strength, and accessibility.
+- **Risk:** 1,046 reportable values, 13 insufficient, 1,040 persistence values, 34 persistent high-risk, 32 units within 0.5 pp of 5%, and 238 within 0.5 pp of 2%.
+- **Market:** 662 strict 2023 units, 397 thin units, 665 forward strict units, and a 659-unit H3b sample for both price and transactions.
+- **Correction:** The Sprint 0 note and plan had reported 646 price and 657 transaction units. That check added the 2018 L01 threshold, which the pre-registration does not require. The pre-registered H3b sample is 659 units for both outcomes. The note is corrected.
+- **Design correction:** The design now records the verified L01 2024/2026 field map, replacing the stale 2023 positions.
+- **Tests:** 12 pass, including the forward panel schema and panel schema tests.
+- **Next:** Sprint 2, `index_v1.csv` and the partition table.
+
+---
+
 ## 2026-12-02 — Phase 1 Build Sprint 0
 
 - **Action:** Verified the checkout and 10 tests, added the fixed seed, added L01/L02 2024 and 2026, added the XIT001 year option, pulled XIT001 2024/2025, and verified the forward field maps.
@@ -14,7 +28,7 @@
 - **XIT001:** pulled 2024 and 2025 for all 47 prefectures. 2024 has 292,933 records and 198,356 usable residential records; 2025 has 292,545 and 198,897. Both cover 1,058 panel units.
 - **L01 coverage:** 2024 has 17,154 residential points in 1,048 units; 2026 has 16,807 in 1,048 units. The 2024-2026 match covers 1,048 units, and 897 have at least three matched sites.
 - **L02 coverage:** 2024 has 12,679 points and 2026 has 12,705, each covering 1,058 units.
-- **H3b decision:** testable. The price sample is 646 units and the transaction sample is 657, both above the 398 gate. The 16 units missing from the price sample are 2.42% of the 662 strict units; no prefecture has less than 50% of its strict units in the sample. H3b stays in v1.
+- **H3b decision:** testable. The pre-registered sample has 659 units for both the price and transaction outcomes, above the 398 gate. This is 3 fewer than the 662 strict units because H3b does not require the 2018 L01 threshold; it is not row loss. No prefecture has less than 50% of its strict units in the sample. H3b stays in v1.
 - **Outputs:** `outputs/sprint0_forward_market_check.md`; `src/00_config.py`; `src/08_download_ksj.py`; `src/13_market_pull.py`; `src/14_market_panel.py`; `tests/test_market_panel.py`; manifests.
 - **Next:** Sprint 1, build `panel_v1.csv` and `market_panel_forward.csv`.
 
