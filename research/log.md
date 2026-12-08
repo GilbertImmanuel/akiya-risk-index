@@ -13,8 +13,9 @@
 - **Map modes:** six existing indicators plus official land price change, 2018-2023. Risk mode has 6 classes and 13 insufficient-evidence hatches. Market mode has 657 measured units, 397 thin-market hatches, and 5 strict low-count insufficient-evidence hatches.
 - **Payload:** 1,773,172 bytes raw and 336,779 bytes gzip across four files. Budget 1,800,000 raw and 350,000 gzip.
 - **Map copy:** coverage banner, analyst display breaks, fiscal-strength language, official land price label, index download link.
-- **Tests:** 20 pass, including `test_map_export.py` and the offline pipeline. Lighthouse accessibility, best practices, and SEO are 100. No console errors across seven modes.
-- **Reviews:** Unslop on the coverage appendix; Lighthouse 100 for accessibility, best practices, and SEO; Goldfish review found one P0 (untracked `index.json`), one rounding defect, and five polish items. All were fixed. The Pages workflow now runs `run_phase1.py --offline` before rendering.
+- **Tests:** 21 pass, including `test_map_export.py` and the offline pipeline. Lighthouse accessibility, best practices, and SEO are 100. No console errors across seven modes.
+- **Reviews:** Unslop on the coverage appendix; Goldfish review found one P0 (untracked `index.json`), one rounding defect, and five polish items. All were fixed. The Pages workflow now runs `run_phase1.py --offline` before rendering.
+- **Publication:** commit `0dec09a`; Pages deploy succeeded; `map.html` and `data/index.json` return 200.
 - **Next:** Sprint 5, report and open data.
 
 ---
